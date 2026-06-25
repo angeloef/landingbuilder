@@ -1,0 +1,22 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Galería — estudios jurídicos (Unsplash License)</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#14110f;color:#f3eee4;margin:0;padding:2rem}
+h1{font-weight:600}p{color:#bdb4a6;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin-top:1.5rem}
+figure{margin:0;background:#1d1a16;border:1px solid #2c261d;border-radius:10px;overflow:hidden}
+img{width:100%;height:170px;object-fit:cover;display:block;background:#221}
+figcaption{padding:.7rem .9rem;font-size:.82rem}
+figcaption b{color:#bd9a5f}
+</style></head><body>
+<h1>Galería de imágenes — estudios jurídicos</h1>
+<p>Licencia Unsplash (uso comercial libre, sin atribución). 10 imágenes verificadas. Manifest: <code>manifest.json</code>.</p>
+<div class="grid" id="g"></div>
+<script>
+fetch('manifest.json').then(r=>r.json()).then(m=>{
+  document.getElementById('g').innerHTML = m.images.map(function(i){
+    return '<figure><img loading="lazy" alt="'+i.alt+'" src="'+i.url+'?w=480&q=60&auto=format&fit=crop"><figcaption><b>'+i.category+'</b><br>'+i.alt+'</figcaption></figure>';
+  }).join('');
+});
+</script>
+</body></html>

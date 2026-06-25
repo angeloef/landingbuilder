@@ -1,0 +1,525 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - button "Skip to Content" [ref=e5]
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - generic "Main Menu" [ref=e9] [cursor=pointer]
+          - link "Law Office of Armando J. Hernandez, P.A." [ref=e10] [cursor=pointer]:
+            - /url: /
+            - img "Law Office of Armando J. Hernandez, P.A." [ref=e11]
+          - link [ref=e12]:
+            - /url: tel:3054000074
+        - navigation [ref=e13]:
+          - list [ref=e14]:
+            - listitem [ref=e15]:
+              - generic "Close the Menu" [ref=e16] [cursor=pointer]:
+                - generic [ref=e17]: Close
+            - listitem [ref=e18]:
+              - generic [ref=e20]:
+                - generic [ref=e21]: Search
+                - searchbox "Search" [ref=e22]
+                - button "Search Our Site" [ref=e23] [cursor=pointer]
+          - navigation [ref=e25]:
+            - menu "Mobile Navigation" [ref=e26]:
+              - listitem [ref=e27]:
+                - menuitem "Home" [ref=e28] [cursor=pointer]
+              - listitem [ref=e29]:
+                - menuitem "About Us" [ref=e30] [cursor=pointer]
+                - generic "Open child menu of About Us" [ref=e31] [cursor=pointer]
+              - listitem [ref=e32]:
+                - menuitem "FAQ" [ref=e33] [cursor=pointer]
+              - listitem [ref=e34]:
+                - menuitem "Criminal Defense" [ref=e35] [cursor=pointer]
+                - generic "Open child menu of Criminal Defense" [ref=e36] [cursor=pointer]
+              - listitem [ref=e37]:
+                - menuitem "Drug Crimes" [ref=e38] [cursor=pointer]
+                - generic "Open child menu of Drug Crimes" [ref=e39] [cursor=pointer]
+              - listitem [ref=e40]:
+                - menuitem "DUI" [ref=e41] [cursor=pointer]
+                - generic "Open child menu of DUI" [ref=e42] [cursor=pointer]
+              - listitem [ref=e43]:
+                - menuitem "Federal Crimes" [ref=e44] [cursor=pointer]
+                - generic "Open child menu of Federal Crimes" [ref=e45] [cursor=pointer]
+              - listitem [ref=e46]:
+                - menuitem "Sex Crimes" [ref=e47] [cursor=pointer]
+                - generic "Open child menu of Sex Crimes" [ref=e48] [cursor=pointer]
+              - listitem [ref=e49]:
+                - menuitem "Theft Crimes" [ref=e50] [cursor=pointer]
+                - generic "Open child menu of Theft Crimes" [ref=e51] [cursor=pointer]
+              - listitem [ref=e52]:
+                - menuitem "Violent Crimes" [ref=e53] [cursor=pointer]
+                - generic "Open child menu of Violent Crimes" [ref=e54] [cursor=pointer]
+              - listitem [ref=e55]:
+                - menuitem "Reviews" [ref=e56] [cursor=pointer]
+              - listitem [ref=e57]:
+                - menuitem "Blog" [ref=e58] [cursor=pointer]
+                - generic "Open child menu of Blog" [ref=e59] [cursor=pointer]
+              - listitem [ref=e60]:
+                - menuitem "Case Results" [ref=e61] [cursor=pointer]
+              - listitem [ref=e62]:
+                - menuitem "Contact Us" [ref=e63] [cursor=pointer]
+              - listitem [ref=e64]:
+                - menuitem "En Espanol" [ref=e65] [cursor=pointer]
+          - list [ref=e69]:
+            - listitem [ref=e70]:
+              - link "Contact Us" [ref=e71] [cursor=pointer]:
+                - /url: /contact-us/
+                - generic [ref=e72]: Contact Us
+            - listitem [ref=e73]:
+              - link "Call Us Today!" [ref=e74]:
+                - /url: tel:3054000074
+                - generic [ref=e75]: Call Us Today!
+          - generic [ref=e76]:
+            - strong [ref=e78]: Follow Us
+            - list [ref=e79]:
+              - listitem [ref=e80]:
+                - link "Facebook" [ref=e81] [cursor=pointer]:
+                  - /url: https://www.facebook.com/LawOfficeOfArmandoHernandez
+              - listitem [ref=e82]:
+                - link "Avvo" [ref=e83] [cursor=pointer]:
+                  - /url: https://www.avvo.com/attorneys/33145-fl-armando-hernandez-1271361.html
+              - listitem [ref=e84]:
+                - link "Instagram" [ref=e85] [cursor=pointer]:
+                  - /url: https://www.instagram.com/lawofficeofarmandojhernandez/
+  - main [ref=e86]:
+    - generic [ref=e88]:
+      - generic [ref=e89]:
+        - emphasis [ref=e90]: Put The Experience of A Former State Prosecutor On Your Side
+        - strong [ref=e91]: Helping You Fight for Your Future, Freedom & Repuation
+        - paragraph [ref=e92]: With over 20 years of trial experience and recognized as a Top 100 Trial Lawyer, Attorney Armando Hernandez uses his experience as a former state prosecutor to achieve the best possible result for his clients; and he can do the same for you.
+      - link "Start Your Defense Today!" [ref=e95] [cursor=pointer]:
+        - /url: /contact-us/
+        - generic [ref=e96]: Start Your Defense Today!
+    - list [ref=e100]:
+      - listitem [ref=e101]:
+        - img "Assistant State Attorney Judicial Circuit" [ref=e103]
+      - listitem [ref=e104]:
+        - img "NTL Top 100 Trial Lawyers" [ref=e106]
+      - listitem [ref=e107]:
+        - img "2026 America's Top 100 Criminal Defense Attorneys" [ref=e109]
+      - listitem [ref=e110]:
+        - img "Lawyers of Distinction 2026" [ref=e112]
+      - listitem [ref=e113]:
+        - img "Attorney and Practice Magazine- Top 10 Criminal Defense Attorney" [ref=e115]
+      - listitem [ref=e116]:
+        - img "Top 10 Criminal Defense Attorney 2025" [ref=e118]
+      - listitem [ref=e119]:
+        - img "NACDA Top Ten 2025" [ref=e121]
+      - listitem [ref=e122]:
+        - img "Avvo Client's Choice Award 2018" [ref=e124]
+      - listitem [ref=e125]:
+        - img "Avvo Reviews Armando" [ref=e127]
+      - listitem [ref=e128]:
+        - img "Avvo Rating Armando 10.0" [ref=e130]
+      - listitem [ref=e131]:
+        - img "NACDL" [ref=e133]
+      - listitem [ref=e134]:
+        - img "Attorney and Practice Magazine's Top 10 Attorney 2022" [ref=e136]
+      - listitem [ref=e137]:
+        - img "Lawyers of Distinction 2023" [ref=e139]
+      - listitem [ref=e140]:
+        - img "Top 10 Criminal Defense Attorney 2023" [ref=e142]
+      - listitem [ref=e143]:
+        - img "FACDL" [ref=e145]
+      - listitem [ref=e146]:
+        - img "Nation's Premier NACDA Top 10 Ranking 2022" [ref=e148]
+    - generic [ref=e152]:
+      - heading "Miami Criminal Defense Attorney" [level=1] [ref=e153]
+      - heading "Protecting Your Rights & Fighting for Your Best Interests" [level=2] [ref=e154]
+      - paragraph [ref=e155]:
+        - text: If you are facing any type of criminal charges in Miami, FL, turn to the trusted legal professionals at
+        - link "Law Office of Armando J. Hernandez, P.A." [ref=e156] [cursor=pointer]:
+          - /url: /about-us/
+        - text: today.
+      - paragraph [ref=e157]: Backed by over 20 years of in-depth legal experience, our criminal defense lawyers in Miami have a comprehensive understanding of FL criminal law.
+      - paragraph [ref=e158]:
+        - text: In fact, our
+        - link "head criminal defense lawyer" [ref=e159] [cursor=pointer]:
+          - /url: /about-us/attorney-profile/
+        - text: was an accomplished prosecutor for many years, giving him unique insight into how the other side of the aisle thinks and operates.
+      - paragraph [ref=e160]:
+        - text: As a prosecutor, our
+        - link "defense attorney successfully handled thousands of cases" [ref=e161] [cursor=pointer]:
+          - /url: /case-results/
+        - text: ranging from misdemeanor
+        - link "DUI offenses" [ref=e162] [cursor=pointer]:
+          - /url: /dui/
+        - text: to
+        - link "first-degree murder charges" [ref=e163] [cursor=pointer]:
+          - /url: /violent-crimes/manslaughter/
+        - text: in Miami.
+      - paragraph [ref=e164]: He can help you, too.
+      - paragraph [ref=e165]:
+        - link "Meet the Attorney" [ref=e166] [cursor=pointer]:
+          - /url: /about-us/attorney-profile/
+          - strong [ref=e167]: Meet the Attorney
+    - generic [ref=e170]:
+      - generic [ref=e171]:
+        - heading "When Should You Hire A Criminal Defense Attorney?" [level=3] [ref=e172]
+        - paragraph [ref=e173]: It is recommended that you should hire a criminal defense attorney as soon as possible.
+        - paragraph [ref=e174]: Of course, it would be useful to have an attorney from the time of you were arrested.
+        - paragraph [ref=e175]: Although this is not possible, you should reach out to an attorney as soon as you are released from your arrest.
+        - paragraph [ref=e176]: Our experienced Miami based criminal defense lawyer is prepared to answer your questions during a free consultation.
+        - paragraph [ref=e177]: Regardless of what type of criminal charges you are facing or how severe they may be, we have the knowledge and skill set required to strongly advocate on your behalf.
+        - paragraph [ref=e178]:
+          - link "Contact the Law Office of Armando J. Hernandez, P.A." [ref=e179] [cursor=pointer]:
+            - /url: /contact-us/
+            - strong [ref=e180]: Contact the Law Office of Armando J. Hernandez, P.A.
+          - strong [ref=e181]: for your FREE consultation from a criminal defense lawyer serving Miami, Florida! We are available to serve clients 24/7.
+      - generic [ref=e182]:
+        - heading "Award-Winning Attorney" [level=3] [ref=e183]
+        - 'heading "The National Trial Lawyers: Top 100 Trial Lawyers" [level=3] [ref=e184]'
+        - paragraph [ref=e185]:
+          - link "Attorney Armando J. Hernandez" [ref=e186] [cursor=pointer]:
+            - /url: /about-us/attorney-profile/
+          - text: has been selected for
+          - strong [ref=e187]: "The National Trial Lawyers: Top 100 Trial Lawyers"
+          - text: for 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, and 2026. He also won numerous legal awards as a prosecutor, and he has a 10.0 Superb AVVO Rating, which is the highest possible rating.
+        - heading "America’s Top 100 Criminal Defense Lawyers®" [level=3] [ref=e188]:
+          - emphasis [ref=e189]: America’s Top 100 Criminal Defense Lawyers®
+        - paragraph [ref=e190]:
+          - link "Miami Attorney Armando Hernandez" [ref=e191] [cursor=pointer]:
+            - /url: /about-us/attorney-profile/
+          - text: has been chosen as one of
+          - emphasis [ref=e192]:
+            - strong [ref=e193]: America’s Top 100 Criminal Defense Lawyers®
+          - strong [ref=e194]: ","
+          - text: an elite assemblage of the highest quality criminal defense lawyers in the state of Florida.
+        - paragraph [ref=e195]:
+          - strong [ref=e196]: The list makes up less than one-half percent (0.5%) of criminal defense lawyers currently practicing in the US.
+        - paragraph [ref=e197]: As your criminal defense representative, we will use all the resources we have at our disposal to help you get the charges you are facing reduced or dismissed.
+        - paragraph [ref=e198]:
+          - strong [ref=e199]: You can rely on us for the relentless and effective legal Miami criminal defense you deserve.
+    - generic [ref=e201]:
+      - generic [ref=e203]:
+        - heading "Firm With A Proven Track Record" [level=4] [ref=e204]
+        - heading "Take a Look at Our Most Recent Wins" [level=5] [ref=e205]
+      - list [ref=e207]:
+        - listitem [ref=e208]:
+          - generic [ref=e209]:
+            - strong [ref=e210]: Not Guilty on all counts
+            - emphasis [ref=e211]: Five Felonies. Zero Convictions.
+        - listitem [ref=e212]:
+          - generic [ref=e213]:
+            - strong [ref=e214]: Dismissed
+            - emphasis [ref=e215]: Attempted First Degree Murder with a Firearm
+        - listitem [ref=e216]:
+          - generic [ref=e217]:
+            - strong [ref=e218]: Dismissed
+            - emphasis [ref=e219]: Sexual Battery on a Minor under the age of 12
+        - listitem [ref=e220]:
+          - generic [ref=e221]:
+            - strong [ref=e222]: Dismissed
+            - emphasis [ref=e223]: Attempted Felony Murder Armed Robbery Firearm
+        - listitem [ref=e224]:
+          - generic [ref=e225]:
+            - strong [ref=e226]: Dismissed
+            - emphasis [ref=e227]: Three counts of Attempted Murder with a Firearm and Kidnapping
+        - listitem [ref=e228]:
+          - generic [ref=e229]:
+            - strong [ref=e230]: No Prison No Conviction
+            - emphasis [ref=e231]: Armed Robbery Firearm
+      - link "More Case Results" [ref=e236] [cursor=pointer]:
+        - /url: /case-results/
+        - generic [ref=e237]: More Case Results
+    - generic [ref=e239]:
+      - heading "As Seen On TV" [level=4] [ref=e242]
+      - list [ref=e244]:
+        - listitem [ref=e245]:
+          - img "CNN" [ref=e247]
+        - listitem [ref=e248]:
+          - img "Fox" [ref=e250]
+        - listitem [ref=e251]:
+          - img "CBS" [ref=e253]
+        - listitem [ref=e254]:
+          - img "MSNBC" [ref=e256]
+        - listitem [ref=e257]:
+          - img "CNN News" [ref=e259]
+        - listitem [ref=e260]:
+          - img "Court TV" [ref=e262]
+        - listitem [ref=e263]:
+          - img "Telemundo" [ref=e265]
+        - listitem [ref=e266]:
+          - img "Univision" [ref=e268]
+    - generic [ref=e272]:
+      - heading "Committed to Excellence Serving Dade County, Florida" [level=3] [ref=e273]
+      - paragraph [ref=e274]:
+        - text: Over the past decade and a half, our
+        - link "criminal defense law firm" [ref=e275] [cursor=pointer]:
+          - /url: /about-us/
+        - text: in Miami, FL has
+        - link "successfully helped countless individuals" [ref=e276] [cursor=pointer]:
+          - /url: /reviews/
+        - text: with their criminal defense needs. We have focused our efforts exclusively in this practice area, which allowed us to become intimately familiar with all its aspects.
+      - paragraph [ref=e277]:
+        - text: From
+        - link "violent crimes" [ref=e278] [cursor=pointer]:
+          - /url: /violent-crimes/
+        - text: to DUI criminal charges to
+        - link "federal crimes" [ref=e279] [cursor=pointer]:
+          - /url: /federal-crimes/
+        - text: and more, we can handle them all.
+      - paragraph [ref=e280]:
+        - text: Our Miami-Dade County criminal defense attorney can efficiently navigate you through the criminal process and ensure your rights are always completely protected. We have a long track record of
+        - link "success in Miami criminal" [ref=e281] [cursor=pointer]:
+          - /url: /blog/2020/march/the-importance-of-hiring-a-criminal-defense-lawy/
+        - text: law, and we want you to be a part of it.
+      - paragraph [ref=e282]: When your rights, reputation, and freedom are at stake, you want to be sure that you are entrusting your criminal case to a firm that can make a difference. Law Office of Armando J. Hernandez, P.A. is that criminal defense law firm in Miami, FL.
+      - paragraph [ref=e284]:
+        - link "Contact Us Today" [ref=e285] [cursor=pointer]:
+          - /url: /contact-us/
+          - strong [ref=e286]: Contact Us Today
+        - text: to Get Started on Your Criminal Defense Case!
+    - generic [ref=e288]:
+      - generic [ref=e290]:
+        - heading "Cases We Handle" [level=4] [ref=e291]
+        - heading "Experienced Defense On Your Side" [level=5] [ref=e292]
+      - list [ref=e294]:
+        - listitem [ref=e295]:
+          - link "Drug Crimes Drug Crimes" [ref=e296] [cursor=pointer]:
+            - /url: /drug-crimes/
+            - img "Drug Crimes"
+            - strong [ref=e298]: Drug Crimes
+        - listitem [ref=e299]:
+          - link "DUI DUI" [ref=e300] [cursor=pointer]:
+            - /url: /dui/
+            - img "DUI"
+            - strong [ref=e302]: DUI
+        - listitem [ref=e303]:
+          - link "Federal Crimes Federal Crimes" [ref=e304] [cursor=pointer]:
+            - /url: /federal-crimes/
+            - img "Federal Crimes"
+            - strong [ref=e306]: Federal Crimes
+        - listitem [ref=e307]:
+          - link "Sex Crimes Sex Crimes" [ref=e308] [cursor=pointer]:
+            - /url: /sex-crimes/
+            - img "Sex Crimes"
+            - strong [ref=e310]: Sex Crimes
+        - listitem [ref=e311]:
+          - link "Theft Crimes Theft Crimes" [ref=e312] [cursor=pointer]:
+            - /url: /theft-crimes/
+            - img "Theft Crimes"
+            - strong [ref=e314]: Theft Crimes
+        - listitem [ref=e315]:
+          - link "Violent Crimes Violent Crimes" [ref=e316] [cursor=pointer]:
+            - /url: /violent-crimes/
+            - img "Violent Crimes"
+            - strong [ref=e318]: Violent Crimes
+        - listitem [ref=e319]:
+          - link "Firearm Offense Firearm Offense" [ref=e320] [cursor=pointer]:
+            - /url: /violent-crimes/firearm-offense/
+            - img "Firearm Offense"
+            - strong [ref=e322]: Firearm Offense
+        - listitem [ref=e323]:
+          - link "Domestic Violence Domestic Violence" [ref=e324] [cursor=pointer]:
+            - /url: /violent-crimes/domestic-violence/
+            - img "Domestic Violence"
+            - strong [ref=e326]: Domestic Violence
+    - generic [ref=e329]:
+      - heading "Individualized Service. Unparalleled Experience." [level=3] [ref=e330]
+      - paragraph [ref=e331]: Hiring a local criminal defense attorney in Miami, FL is beneficial to you because they are usually familiar with the courts and the prosecutors who will likely be working on your criminal case.
+      - paragraph [ref=e332]: If you retain a criminal defense lawyer who knows exactly what to expect from the prosecution, your criminal case could greatly benefit.
+      - paragraph [ref=e333]: For the average person, the law is very intimidating to face alone. It is very complex and often riddled with loopholes.
+      - paragraph [ref=e334]: Miami criminal attorney Mr. Hernandez is intimately involved with the law, and we can help guide you through the proceedings step by step.
+      - paragraph [ref=e335]: You could face penalties, prison time, civil penalties, and professional results for a criminal conviction in any criminal matter.
+      - paragraph [ref=e336]: However, the right Miami criminal attorney can substantially contrast the case outcome the state will prosecute against you.
+      - paragraph [ref=e337]:
+        - text: At the Law Office of Armando J. Hernandez, P.A., our defensive team is firmly devoted to defending our clients’ rights and
+        - link "providing due process in the Miami criminal justice system." [ref=e338] [cursor=pointer]:
+          - /url: https://www.ojp.gov/ncjrs/virtual-library/abstracts/blueprint-80s-design-dade-miami-criminal-justice-system
+      - paragraph [ref=e339]: As a boutique criminal law firm in Miami, our criminal defense lawyers are able to dedicate 100% of our efforts, resources, and time to each client we represent. When you hire Law Office of Armando J. Hernandez, P.A., you get an entire team of knowledgeable legal professionals working for you.
+      - paragraph [ref=e340]: We can help you make well-informed decisions at each stage as we navigate you. Our criminal defense team will stay in constant communication with you, ensuring you are always fully up to date on your case.
+      - paragraph [ref=e341]: Facing criminal charges of any kind in Dade County, Florida, is a situation that nobody wants to experience. However, if you are under arrest in Miami on any criminal charge, it is crucial to know your legal rights and what you can do in this situation.
+      - paragraph [ref=e342]: A Miami-Dade County criminal attorney is essential if you intend to fight the charges against you.
+      - paragraph [ref=e343]: Whether you know you have violated the law or were wrongfully charged with a crime you did not commit, legal representation is vital when defending your rights.
+      - paragraph [ref=e344]:
+        - strong [ref=e345]: Also, we are available 24/7, so you can be sure that we will be there for you when you need us most. Se habla español.
+    - generic [ref=e347]:
+      - heading "Why Choose Our Firm" [level=4] [ref=e350]
+      - list [ref=e351]:
+        - listitem [ref=e352]:
+          - strong [ref=e355]: Over 20 Years of Defense Experience
+        - listitem [ref=e356]:
+          - strong [ref=e359]: Thousands of Cases Successfully Handled
+        - listitem [ref=e360]:
+          - strong [ref=e363]: Free Initial Case Review
+        - listitem [ref=e364]:
+          - strong [ref=e367]: Exclusive Focus on Criminal Defense Law
+        - listitem [ref=e368]:
+          - strong [ref=e371]: Available 24/7
+        - listitem [ref=e372]:
+          - strong [ref=e375]: Former State Prosecutor
+    - generic [ref=e380]:
+      - heading "Boutique Criminal Law Firm in Miami" [level=3] [ref=e381]
+      - paragraph [ref=e382]: As a boutique criminal law firm in Miami, our criminal defense lawyers are able to dedicate 100% of our efforts, resources, and time to each client we represent. When you hire Law Office of Armando J. Hernandez, P.A., you get an entire team of knowledgeable legal professionals working for you.
+      - paragraph [ref=e383]: We can help you make well-informed decisions at each stage as we navigate you. Our criminal defense team will stay in constant communication with you, ensuring you are always fully up to date on your case.
+      - paragraph [ref=e384]: Facing criminal charges of any kind in Dade County, Florida, is a situation that nobody wants to experience. However, if you are under arrest in Miami on any criminal charge, it is crucial to know your legal rights and what you can do in this situation.
+      - paragraph [ref=e385]: A Miami-Dade County criminal attorney is essential if you intend to fight the charges against you.
+      - paragraph [ref=e386]: Whether you know you have violated the law or were wrongfully charged with a crime you did not commit, legal representation is vital when defending your rights.
+      - paragraph [ref=e387]:
+        - strong [ref=e388]: Also, we are available 24/7, so you can be sure that we will be there for you when you need us most. Se habla español.
+    - generic [ref=e390]:
+      - generic [ref=e392]:
+        - heading "Our Clients Are Our Number One Priority" [level=4] [ref=e395]
+        - list [ref=e398]:
+          - listitem [ref=e399]:
+            - blockquote [ref=e400]:
+              - strong [ref=e401]: "\"I HIGHLY RECOMMEND HIM!\""
+              - generic [ref=e402]: I was facing up to 60 years for 5 felony charges, one of them was an aggravated battery on a law enforcement officer. Even though I knew I haven’t committed that I still worried cause the system is built to break people. I was 9 months in jail and me and Armando decided to demand a speeding trial, that was gold. He did an AMAZING job in trial where he was able to make me not guilty of all felony counts. I ended with 2 minor misdemeanors and left jail right away. He’s very knowledgeable and very “aggressive” in trial!!!! I will be grateful for him and I’ll keep telling people how good Armando is. I HIGHLY RECOMMEND HIM!
+              - generic [ref=e404]: "- Armando"
+          - listitem [ref=e405]:
+            - blockquote [ref=e406]:
+              - strong [ref=e407]: "\"I am extremely happy with the results of Armando and his entire work team\""
+              - paragraph [ref=e409]: I am extremely happy with the results of Armando and his entire work team. My 15-year-old brother, who I will withhold his name for privacy, was involved in a strong case, he was accused of murder and armed robbery, his was looking at 25 years to life in prison. As a family we were devastated but thanks to God and putting together the achievement that my brother was given a Bootcamp program in 7 months, currently my brother is in the program that will only last 6 months and he will return home. Thanks to all your work team, mainly Carlos and Natasha, may God bless you and may you continue helping many people, happy to have Armando as a family lawyer.
+              - generic [ref=e411]: "- Lilibeth"
+          - listitem [ref=e412]:
+            - blockquote [ref=e413]:
+              - strong [ref=e414]: "\"I highly recommend the whole team. Thanks Again!\""
+              - generic [ref=e415]: Mr. Hernandez was great and his office just as good. From the get go they took charge and all our stress was handed to them to take care of. They removed 5 driving citations, no points, no fines, nothing. Case closed. He and his office know how to handle these cases. They give it there personal involvement from the start. I highly recommend the whole team. Thanks Again!
+              - generic [ref=e417]: "- RH"
+          - listitem [ref=e418]:
+            - blockquote [ref=e419]:
+              - generic [ref=e420]: I consider myself fortunate to have come through this very unpleasant situation and feel that Armando did an excellent job in defending me and securing the outcome of my case.
+              - generic [ref=e422]: "- David"
+        - link "Read More Reviews" [ref=e426] [cursor=pointer]:
+          - /url: /reviews/
+          - generic [ref=e427]: Read More Reviews
+      - generic [ref=e430]:
+        - generic [ref=e433]:
+          - generic [ref=e435]:
+            - heading "Don't Face The Charges Against You Alone" [level=1] [ref=e436]
+            - heading "Proudly Serving Clients in Miami & Surrounding Areas" [level=5] [ref=e437]
+            - paragraph [ref=e438]: Call or Fill Out The Form Below to Schedule a Free Initial Case Review
+          - generic [ref=e439]:
+            - group [ref=e440]:
+              - list [ref=e441]:
+                - listitem [ref=e442]:
+                  - generic [ref=e443]:
+                    - generic [ref=e444]: First Name
+                    - textbox "First Name" [ref=e445]
+                - listitem [ref=e446]:
+                  - generic [ref=e447]:
+                    - generic [ref=e448]: Last Name
+                    - textbox "Last Name" [ref=e449]
+                - listitem [ref=e450]:
+                  - generic [ref=e451]:
+                    - generic [ref=e452]: Phone
+                    - textbox "Phone" [ref=e453]
+                - listitem [ref=e454]:
+                  - generic [ref=e455]:
+                    - generic [ref=e456]: Email
+                    - textbox "Email" [ref=e457]
+                - listitem [ref=e458]:
+                  - generic [ref=e459]:
+                    - generic [ref=e460]: Are you a new client?
+                    - combobox "Are you a new client?" [ref=e461]:
+                      - option [selected]
+                      - option "Yes, I am a potential new client"
+                      - option "No, I'm a current existing client"
+                      - option "I'm neither."
+                - listitem [ref=e462]:
+                  - generic [ref=e463]:
+                    - generic [ref=e464]: How can we help you?
+                    - textbox "How can we help you?" [ref=e465]
+                - listitem [ref=e466]:
+                  - generic [ref=e468]:
+                    - text: By submitting, you agree to receive text messages from Law Office of Armando J. Hernandez, P.A. at the number provided, including those related to your inquiry, follow-ups, and review requests, via automated technology. Consent is not a condition of purchase. Msg & data rates may apply. Msg frequency may vary. Reply STOP to cancel or HELP for assistance.
+                    - link "Acceptable Use Policy" [ref=e469] [cursor=pointer]:
+                      - /url: https://www.scorpion.co/acceptable-use-policy/
+            - button "Send Message" [ref=e471] [cursor=pointer]:
+              - generic [ref=e472]: Send Message
+        - list [ref=e480]:
+          - listitem [ref=e481]:
+            - strong [ref=e482]: Main Office
+            - generic [ref=e483]:
+              - text: 3191 Coral Way,
+              - text: Suite 1005,
+              - text: Miami, FL 33145
+            - link "[+] Map & Directions" [ref=e484] [cursor=pointer]:
+              - /url: https://www.google.com/maps?cid=3411922404267215557
+  - contentinfo [ref=e485]:
+    - generic [ref=e487]:
+      - navigation [ref=e489]:
+        - list [ref=e491]:
+          - listitem [ref=e492]:
+            - link "Home" [ref=e493] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e494]:
+            - link "About Us" [ref=e495] [cursor=pointer]:
+              - /url: /about-us/
+          - listitem [ref=e496]:
+            - link "FAQ" [ref=e497] [cursor=pointer]:
+              - /url: /about-us/faq/
+          - listitem [ref=e498]:
+            - link "Criminal Defense" [ref=e499] [cursor=pointer]:
+              - /url: /criminal-defense/
+          - listitem [ref=e500]:
+            - link "Drug Crimes" [ref=e501] [cursor=pointer]:
+              - /url: /drug-crimes/
+          - listitem [ref=e502]:
+            - link "Federal Crimes" [ref=e503] [cursor=pointer]:
+              - /url: /federal-crimes/
+          - listitem [ref=e504]:
+            - link "Reviews" [ref=e505] [cursor=pointer]:
+              - /url: /reviews/
+          - listitem [ref=e506]:
+            - link "Blog" [ref=e507] [cursor=pointer]:
+              - /url: /blog/
+          - listitem [ref=e508]:
+            - link "Case Results" [ref=e509] [cursor=pointer]:
+              - /url: /case-results/
+          - listitem [ref=e510]:
+            - link "Contact Us" [ref=e511] [cursor=pointer]:
+              - /url: /contact-us/
+          - listitem [ref=e512]:
+            - link "En Espanol" [ref=e513] [cursor=pointer]:
+              - /url: /espanol/
+      - generic [ref=e514]:
+        - link "Law Office of Armando J. Hernandez, P.A." [ref=e517] [cursor=pointer]:
+          - /url: /
+          - img "Law Office of Armando J. Hernandez, P.A." [ref=e518]
+        - generic [ref=e520]:
+          - strong [ref=e522]: Address
+          - generic [ref=e523]:
+            - text: 3191 Coral Way Suite 1005
+            - text: Miami, FL 33145
+          - link "Map & Directions" [ref=e524] [cursor=pointer]:
+            - /url: https://www.google.com/maps?cid=3411922404267215557
+        - generic [ref=e525]:
+          - generic [ref=e526]:
+            - generic [ref=e527]: Request Your Consultation
+            - link "(305) 400-0074" [ref=e528]:
+              - /url: tel:3054000074
+          - generic [ref=e529]:
+            - strong [ref=e531]: Follow Us
+            - list [ref=e532]:
+              - listitem [ref=e533]:
+                - link "Facebook" [ref=e534] [cursor=pointer]:
+                  - /url: https://www.facebook.com/LawOfficeOfArmandoHernandez
+              - listitem [ref=e535]:
+                - link "Avvo" [ref=e536] [cursor=pointer]:
+                  - /url: https://www.avvo.com/attorneys/33145-fl-armando-hernandez-1271361.html
+              - listitem [ref=e537]:
+                - link "Instagram" [ref=e538] [cursor=pointer]:
+                  - /url: https://www.instagram.com/lawofficeofarmandojhernandez/
+    - generic [ref=e540]:
+      - generic [ref=e541]:
+        - generic [ref=e542]:
+          - text: The information on this website is for general information purposes only. Nothing on this site should be taken as legal advice for any individual case or situation.
+          - text: This information is not intended to create, and receipt or viewing does not constitute, an attorney-client relationship. La información contenida en esta página web tiene el fin de ofrecer solo información general. Nada de lo contenido en ella deberá ser entendido como consejo legal para un caso o situación individual. Esta información no crea, ni su recepción o lectura constituyen, ninguna relación entre abogado y cliente
+        - paragraph [ref=e543]: © 2026 All Rights Reserved.
+        - navigation [ref=e544]:
+          - menu "Footer Navigation" [ref=e545]:
+            - menuitem "Site Map" [ref=e546]:
+              - link "Site Map" [ref=e547] [cursor=pointer]:
+                - /url: /site-map/
+            - menuitem "Privacy Policy" [ref=e548]:
+              - link "Privacy Policy" [ref=e549] [cursor=pointer]:
+                - /url: /privacy-policy/
+            - menuitem "Site Search" [ref=e550]:
+              - link "Site Search" [ref=e551] [cursor=pointer]:
+                - /url: /site-search/
+      - link "Internet Marketing Experts" [ref=e553] [cursor=pointer]:
+        - /url: https://www.scorpion.co/law-firms/
+        - img "Internet Marketing Experts" [ref=e554]

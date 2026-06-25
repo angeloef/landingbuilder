@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Estudio Jurídico Riegel & Asoc. — Abogados en Oberá, Misiones</title>
+<meta name="description" content="Estudio jurídico en Oberá con práctica en derecho laboral, civil, penal y previsional. Asesoramiento serio y cercano para personas y familias de Misiones." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231a1614'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='15' fill='%239b3b3b' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --ink:#1a1614; --ink-2:#241e1b; --stone:#f3efe8; --stone-2:#e9e2d6; --card:#fffdf9;
+  --ox:#8f3434; --ox-bright:#a84545; --ox-deep:#6f2727;
+  --text:#2c2521; --muted:#7a7068; --line:rgba(40,32,28,.13);
+  --maxw:1140px; --pad:clamp(1.2rem,4vw,2.4rem);
+  --r:10px; --ease:cubic-bezier(.16,1,.3,1);
+  --serif:"Playfair Display",Georgia,serif; --sans:"Inter",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:var(--sans);color:var(--text);background:var(--stone);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.07;letter-spacing:-.01em;color:var(--ink)}
+.wrap{max-width:var(--maxw);margin:0 auto;padding-inline:var(--pad)}
+.eyebrow{font-family:var(--sans);font-size:.74rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--ox)}
+.btn{display:inline-flex;align-items:center;gap:.55rem;min-height:48px;padding:.85rem 1.6rem;border-radius:4px;font-weight:600;font-size:.92rem;transition:transform .3s var(--ease),background .3s var(--ease),color .3s var(--ease),box-shadow .3s var(--ease)}
+.btn-primary{background:var(--ox);color:#fbf4f0;box-shadow:0 12px 26px -14px rgba(143,52,52,.8)}
+.btn-primary:hover{background:var(--ox-deep);transform:translateY(-3px)}
+.btn-ghost{border:1px solid rgba(251,244,240,.5);color:#fbf4f0}
+.btn-ghost:hover{background:rgba(251,244,240,.1);transform:translateY(-3px)}
+.btn-dark{border:1px solid var(--ink);color:var(--ink)}
+.btn-dark:hover{background:var(--ink);color:var(--stone);transform:translateY(-3px)}
+.btn:focus-visible,a:focus-visible{outline:2px solid var(--ox-bright);outline-offset:3px}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;padding:1.25rem 0;transition:background .4s var(--ease),box-shadow .4s var(--ease),padding .4s var(--ease)}
+header.scrolled{background:rgba(26,22,20,.86);backdrop-filter:blur(11px);box-shadow:0 1px 0 rgba(168,69,69,.25);padding:.6rem 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.65rem;color:#fbf4f0}
+.crest{width:38px;height:38px;border:1px solid var(--ox-bright);border-radius:6px;display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:1.15rem;color:var(--ox-bright);flex:none}
+.brand b{font-family:var(--serif);font-size:1.22rem;font-weight:600;line-height:1}
+.brand span{display:block;font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:#c9beb4;margin-top:2px}
+.nav-links{display:flex;align-items:center;gap:1.9rem}
+.nav-links a{font-size:.9rem;font-weight:500;color:#fbf4f0;opacity:.85;position:relative;transition:opacity .25s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:1.5px;background:var(--ox-bright);transition:width .3s var(--ease)}
+.nav-links a:hover{opacity:1}.nav-links a:hover::after{width:100%}
+.nav-links > .btn-primary{display:none}
+.burger{display:none;flex-direction:column;gap:5px;background:none;border:0;padding:10px;cursor:pointer}
+.burger span{width:26px;height:2px;background:#fbf4f0;transition:.3s var(--ease)}
+
+/* hero — photographic */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fbf4f0;overflow:hidden}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hero::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,16,14,.55) 0%,rgba(20,16,14,.35) 40%,rgba(20,16,14,.92) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-block:0 5rem;width:100%}
+.hero h1{font-size:clamp(2.6rem,7vw,5.1rem);max-width:16ch;margin:1rem 0 1.3rem}
+.hero h1 em{font-style:italic;color:#e9b9b9}
+.lede{font-size:clamp(1.05rem,2.1vw,1.28rem);max-width:50ch;color:#ece3da}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid rgba(251,244,240,.22);font-size:.85rem;color:#d8cec4}
+.hero-meta b{color:#e9b9b9}
+
+section{padding-block:clamp(4rem,9vw,7.5rem)}
+.sec-head{max-width:56ch}
+.sec-head h2{font-size:clamp(2.1rem,5vw,3.3rem);margin:.7rem 0 1rem}
+.sec-head p{color:#5a514a;font-size:1.05rem}
+
+/* areas + image split */
+.areas-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);margin-top:3rem;align-items:center}
+.areas{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.acard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem 1.4rem;transition:transform .4s var(--ease),box-shadow .4s var(--ease),border-color .4s var(--ease)}
+.acard:hover{transform:translateY(-5px);box-shadow:0 22px 44px -28px rgba(40,25,25,.4);border-color:rgba(143,52,52,.4)}
+.acard .ic{width:40px;height:40px;display:grid;place-items:center;border-radius:9px;background:#f5e9e6;color:var(--ox);margin-bottom:.9rem}
+.acard h3{font-size:1.3rem;margin-bottom:.35rem}
+.acard p{font-size:.92rem;color:#5a514a}
+.areas-photo{position:relative;border-radius:14px;overflow:hidden;min-height:340px;box-shadow:0 30px 60px -30px rgba(40,25,25,.5)}
+.areas-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.areas-photo .badge{position:absolute;left:1.2rem;bottom:1.2rem;z-index:2;background:rgba(26,22,20,.78);backdrop-filter:blur(6px);color:#fbf4f0;padding:.7rem 1rem;border-radius:8px;font-size:.82rem;border:1px solid rgba(168,69,69,.4)}
+
+/* approach band over image */
+.approach{position:relative;color:#fbf4f0;overflow:hidden}
+.approach-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.approach::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(20,16,14,.94) 30%,rgba(111,39,39,.78))}
+.approach .wrap{position:relative;z-index:2}
+.quote{font-family:var(--serif);font-size:clamp(1.9rem,4.4vw,2.9rem);line-height:1.16;max-width:20ch}
+.quote em{color:#e9b9b9;font-style:italic}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.6rem}
+.value{padding-top:1.2rem;border-top:2px solid rgba(233,185,185,.4)}
+.value b{font-family:var(--serif);font-size:1.25rem;color:#fbf4f0;display:block;margin-bottom:.3rem}
+.value p{font-size:.92rem;color:#d8cec4}
+
+/* estudio + photo */
+.estudio-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.estudio-photo{border-radius:14px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(40,25,25,.5);aspect-ratio:4/3}
+.estudio-photo img{width:100%;height:100%;object-fit:cover}
+.estudio h2{font-size:clamp(2rem,5vw,3rem);margin:.7rem 0 1rem}
+.estudio p{color:#5a514a;margin-bottom:1rem}
+.estudio .addr{display:inline-flex;gap:.5rem;align-items:center;font-size:.92rem;color:var(--ox-deep);font-weight:600}
+
+/* contact over image */
+.contact{position:relative;color:#fbf4f0;overflow:hidden}
+.contact-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.contact::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,16,14,.82),rgba(20,16,14,.92))}
+.contact .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.contact h2{font-size:clamp(2rem,5vw,3rem)}
+.contact .lede{margin-top:1rem;color:#ece3da}
+.cdetails{display:grid;gap:.5rem;margin-top:2rem}
+.crow{display:flex;gap:1rem;align-items:center;padding:1rem 1.1rem;border:1px solid rgba(251,244,240,.2);border-radius:8px;background:rgba(255,255,255,.03);transition:background .3s var(--ease),transform .3s var(--ease)}
+.crow:hover{background:rgba(168,69,69,.14);transform:translateX(4px)}
+.crow .ic{color:#e9b9b9}
+.crow b{display:block;font-size:.7rem;letter-spacing:.13em;text-transform:uppercase;color:#c9beb4}
+.crow span{font-size:1.0rem;color:#fbf4f0}
+.cta-card{background:rgba(26,22,20,.7);backdrop-filter:blur(8px);border:1px solid rgba(168,69,69,.4);border-radius:14px;padding:clamp(1.8rem,4vw,2.6rem);text-align:center}
+.cta-card h3{font-size:1.5rem;color:#fbf4f0;margin-bottom:.6rem}
+.cta-card p{color:#d8cec4;font-size:.95rem;margin-bottom:1.6rem}
+
+footer{background:#14100e;color:#9c9088;padding-block:3rem 2.2rem;font-size:.87rem}
+.foot-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.6rem;padding-bottom:1.8rem;border-bottom:1px solid rgba(168,69,69,.18)}
+.foot-top .brand b,.foot-top .crest{color:#fbf4f0}
+.foot-cols{display:flex;gap:2.2rem;flex-wrap:wrap}
+.foot-cols a:hover{color:#e9b9b9}
+.disclaimer{margin-top:1.6rem;font-size:.76rem;color:#6a615a;max-width:82ch;line-height:1.55}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal[data-d="1"]{transition-delay:.08s}.reveal[data-d="2"]{transition-delay:.16s}.reveal[data-d="3"]{transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1!important;transform:none!important;transition:none!important}
+  .btn,.acard,.crow{transition:none!important}
+}
+
+@media (max-width:860px){
+  .nav-links{position:fixed;inset:0 0 0 auto;width:min(78vw,320px);flex-direction:column;align-items:flex-start;justify-content:center;gap:1.5rem;padding:2rem 2.2rem;background:rgba(26,22,20,.98);backdrop-filter:blur(8px);transform:translateX(100%);transition:transform .4s var(--ease)}
+  .nav-links.open{transform:none}
+  .nav-links a{font-size:1.15rem}
+  .nav-links > .btn-primary{display:inline-flex}
+  .burger{display:flex}
+  body.menu-open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  body.menu-open .burger span:nth-child(2){opacity:0}
+  body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .areas-wrap,.estudio-grid,.contact .wrap{grid-template-columns:1fr}
+  .values{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .areas{grid-template-columns:1fr}
+  .hero{min-height:auto;align-items:flex-start}
+  .hero .wrap{padding-block:8rem 3.5rem}
+}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <nav class="nav wrap" aria-label="Principal">
+    <a href="#inicio" class="brand" aria-label="Estudio Jurídico Riegel — inicio">
+      <span class="crest" aria-hidden="true">R</span>
+      <span><b>Riegel&nbsp;&amp;&nbsp;Asoc.</b><span>Estudio Jurídico · Oberá</span></span>
+    </a>
+    <div class="nav-links" id="menu">
+      <a href="#areas">Áreas</a>
+      <a href="#enfoque">Enfoque</a>
+      <a href="#estudio">El estudio</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn-primary" href="#contacto">Consultar</a>
+    </div>
+    <a class="btn btn-ghost nav-cta" href="#contacto">Solicitar consulta</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <img class="hero-img" src="https://images.unsplash.com/photo-1568667256549-094345857637?w=1800&q=72&auto=format&fit=crop" alt="Biblioteca jurídica con tomos de leyes" fetchpriority="high" />
+    <div class="wrap">
+      <p class="eyebrow reveal" style="color:#e9b9b9">Oberá · Misiones</p>
+      <h1 class="reveal" data-d="1">Defensa jurídica <em>seria y cercana</em>.</h1>
+      <p class="lede reveal" data-d="2">Un estudio con práctica en derecho laboral, civil, penal y previsional. Acompañamos a las personas y familias de Oberá en cada instancia, con criterio y compromiso.</p>
+      <div class="hero-cta reveal" data-d="3">
+        <a class="btn btn-primary" href="#contacto">Solicitar una consulta</a>
+        <a class="btn btn-ghost" href="#areas">Ver áreas de práctica</a>
+      </div>
+      <div class="hero-meta reveal" data-d="3">
+        <span><b>H. Larrea 844</b> · Oberá, Misiones</span>
+        <span><b>Laboral · Civil · Penal · Previsional</b></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="areas">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Áreas de práctica</p>
+        <h2>Cuatro especialidades, un mismo compromiso.</h2>
+        <p>Concentramos la práctica en las materias que más afectan el día a día de las personas y los trabajadores de la región.</p>
+      </div>
+      <div class="areas-wrap">
+        <div class="areas">
+          <article class="acard reveal" data-d="1">
+            <div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2a4 4 0 0 1 4 4v2H8V6a4 4 0 0 1 4-4zM6 8h12l-1 12H7L6 8z"/></svg></div>
+            <h3>Derecho Laboral</h3>
+            <p>Despidos, reclamos y accidentes de trabajo. Defensa de los derechos del trabajador.</p>
+          </article>
+          <article class="acard reveal" data-d="2">
+            <div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 7h18M3 12h18M3 17h12"/></svg></div>
+            <h3>Derecho Civil</h3>
+            <p>Contratos, daños, sucesiones y conflictos de propiedad con seguimiento integral.</p>
+          </article>
+          <article class="acard reveal" data-d="1">
+            <div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v18M5 7l7-4 7 4M4 21h16"/></svg></div>
+            <h3>Derecho Penal</h3>
+            <p>Defensa penal con intervención estratégica y acompañamiento en cada etapa del proceso.</p>
+          </article>
+          <article class="acard reveal" data-d="2">
+            <div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M14 3v5h5"/></svg></div>
+            <h3>Previsional</h3>
+            <p>Jubilaciones, pensiones y trámites previsionales con asesoramiento claro.</p>
+          </article>
+        </div>
+        <div class="areas-photo reveal" data-d="2">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1100&q=70&auto=format&fit=crop" alt="Firma de documentos legales con lapicera" />
+          <span class="badge">Atención personalizada en cada expediente</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="enfoque" class="approach">
+    <img class="approach-img" loading="lazy" src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?w=1800&q=70&auto=format&fit=crop" alt="Bustos clásicos junto a una biblioteca jurídica" />
+    <div class="wrap">
+      <p class="eyebrow reveal" style="color:#e9b9b9">El enfoque</p>
+      <p class="quote reveal" data-d="1">Cada caso merece <em>tiempo, criterio y una estrategia propia</em>.</p>
+      <div class="values">
+        <div class="value reveal" data-d="1"><b>Cercanía</b><p>Un trato directo y humano, sin tecnicismos que distancien al cliente del proceso.</p></div>
+        <div class="value reveal" data-d="2"><b>Criterio</b><p>Análisis riguroso de cada expediente para definir la mejor estrategia posible.</p></div>
+        <div class="value reveal" data-d="3"><b>Compromiso</b><p>Acompañamiento sostenido hasta la resolución, informando en cada instancia.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="estudio">
+    <div class="wrap estudio-grid">
+      <div class="estudio-photo reveal">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=1100&q=70&auto=format&fit=crop" alt="Escritorio de estudio jurídico con documentos" />
+      </div>
+      <div class="estudio reveal" data-d="1">
+        <p class="eyebrow">El estudio</p>
+        <h2>Estudio Jurídico Riegel &amp; Asociados</h2>
+        <p>Un estudio jurídico de Oberá dedicado a brindar asesoramiento y patrocinio en derecho laboral, civil, penal y previsional. Combinamos rigor profesional con un trato cercano para acompañar a cada persona que confía su caso.</p>
+        <p class="addr"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> H. Larrea 844 — Oberá, Misiones</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contact">
+    <img class="contact-img" loading="lazy" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1800&q=70&auto=format&fit=crop" alt="Edificio corporativo moderno" />
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" style="color:#e9b9b9">Contacto</p>
+        <h2>Conversemos sobre tu caso.</h2>
+        <p class="lede">Acercanos tu situación y coordinamos una consulta para evaluar los pasos a seguir.</p>
+        <div class="cdetails">
+          <div class="crow">
+            <span class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-5.5 7-11a7 7 0 1 0-14 0c0 5.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <span><b>Estudio</b>H. Larrea 844 — Oberá, Misiones</span>
+          </div>
+          <div class="crow">
+            <span class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+            <span><b>Teléfono</b>A confirmar con el estudio</span>
+          </div>
+        </div>
+      </div>
+      <div class="cta-card reveal" data-d="1">
+        <h3>Solicitar una consulta</h3>
+        <p>Coordiná una entrevista para analizar tu caso con la atención que merece.</p>
+        <a class="btn btn-primary" href="#estudio">Cómo llegar al estudio</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="brand"><span class="crest" aria-hidden="true">R</span><span><b>Riegel &amp; Asoc.</b><span style="color:#8a7f76">Estudio Jurídico · Oberá</span></span></div>
+      <div class="foot-cols">
+        <a href="#areas">Áreas</a><a href="#enfoque">Enfoque</a><a href="#estudio">El estudio</a><a href="#contacto">Contacto</a>
+      </div>
+    </div>
+    <p class="disclaimer">© <span id="yr"></span> Estudio Jurídico Riegel &amp; Asoc. — H. Larrea 844, Oberá, Misiones. Áreas de práctica: laboral, civil, penal y previsional. Este sitio tiene fines informativos y no constituye asesoramiento legal ni genera relación profesional; cada caso requiere una consulta particular. Datos de contacto a confirmar con el estudio.</p>
+  </div>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"LegalService","name":"Estudio Jurídico Riegel & Asoc.","description":"Estudio jurídico en Oberá con práctica en derecho laboral, civil, penal y previsional.","areaServed":"Oberá, Misiones, Argentina","address":{"@type":"PostalAddress","streetAddress":"H. Larrea 844","addressLocality":"Oberá","addressRegion":"Misiones","addressCountry":"AR"}}
+  </script>
+</footer>
+
+<script>
+(function(){
+  var rm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hdr = document.getElementById('hdr');
+  var onScroll = function(){ hdr.classList.toggle('scrolled', window.scrollY > 40); };
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+  var burger = document.getElementById('burger'), menu = document.getElementById('menu');
+  function closeMenu(){ menu.classList.remove('open'); document.body.classList.remove('menu-open'); burger.setAttribute('aria-expanded','false'); }
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    document.body.classList.toggle('menu-open', open);
+    burger.setAttribute('aria-expanded', String(open));
+  });
+  menu.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeMenu); });
+  var els = document.querySelectorAll('.reveal');
+  if (rm || !('IntersectionObserver' in window)) {
+    els.forEach(function(e){ e.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {threshold:.14, rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){ io.observe(e); });
+    setTimeout(function(){ els.forEach(function(e){ e.classList.add('in'); }); }, 2200);
+  }
+  document.getElementById('yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>

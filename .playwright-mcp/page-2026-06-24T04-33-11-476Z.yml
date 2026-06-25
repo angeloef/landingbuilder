@@ -1,0 +1,747 @@
+- generic [active] [ref=e1]:
+  - list "Accessibility Menu":
+    - listitem:
+      - button "Accessibility Tools"
+    - listitem:
+      - button "Skip to main content"
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "Goldberg & Rosen Trial Lawyers Website Logo" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "Goldberg & Rosen Trial Lawyers Website Logo" [ref=e8]
+      - navigation [ref=e10]:
+        - button "Open/Close Menu" [ref=e11] [cursor=pointer]:
+          - generic [ref=e12]: Menu
+  - main [ref=e13]:
+    - generic [ref=e14]:
+      - generic [ref=e16]:
+        - heading "Goldberg & Rosen | Top Miami Attorneys" [level=1] [ref=e17]
+        - generic [ref=e19]:
+          - heading "Billions Recovered Nationwide" [level=2] [ref=e20]
+          - paragraph [ref=e21]: “Some of the best lawyering I’ve ever seen.”
+          - paragraph [ref=e22]: — Court Documents, 11th Judicial Circuit Court of Florida
+      - generic [ref=e23]:
+        - img
+    - generic [ref=e26]:
+      - img "Goldberg & Rosen logo" [ref=e28]
+      - heading "Our Results Speak For Themselves." [level=2] [ref=e29]:
+        - text: Our Results Speak
+        - generic [ref=e30]: For Themselves.
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - generic [ref=e34]:
+          - group "8 / 9" [ref=e35]:
+            - generic [ref=e36]:
+              - heading "Motor Vehicle Accident $18.5 Million" [level=2] [ref=e37]:
+                - link "Motor Vehicle Accident $18.5 Million" [ref=e38] [cursor=pointer]:
+                  - /url: /case-results/#result-3
+                  - generic [ref=e39]: Motor Vehicle Accident
+                  - text: $18.5 Million
+              - paragraph [ref=e40]: Awarded to a victim who was struck by vehicle and catastrophically injured
+            - generic:
+              - img "Case results media"
+          - group "9 / 9":
+            - generic:
+              - heading "Motor Vehicle Accident $8 Million" [level=2]:
+                - link "Motor Vehicle Accident $8 Million":
+                  - /url: /case-results/#result-6
+                  - generic: Motor Vehicle Accident
+                  - text: $8 Million
+              - paragraph: Settled for 80x more than insurance policy limits
+            - generic:
+              - img "Case results media"
+          - group "1 / 9":
+            - generic:
+              - heading "Surfside Condo Collapse $1.2 Billion" [level=2]:
+                - generic: Surfside Condo Collapse
+                - text: $1.2 Billion
+              - paragraph: Largest single-event settlement in Florida history
+            - generic:
+              - img "Case results media"
+          - group "2 / 9" [ref=e41]:
+            - generic [ref=e42]:
+              - heading "Truck Accident $23 Million" [level=2] [ref=e43]:
+                - generic [ref=e44]: Truck Accident
+                - text: $23 Million
+              - paragraph [ref=e45]: Recovered for crash victim who suffered a mild traumatic brain injury
+            - generic:
+              - img "Case results media"
+          - group "3 / 9":
+            - generic:
+              - heading "Wrongful Death $15 Million" [level=2]:
+                - generic: Wrongful Death
+                - text: $15 Million
+              - paragraph: Recovered for the family of a teenager who drowned
+            - generic:
+              - img "Case results media"
+          - group "4 / 9":
+            - generic:
+              - heading "Motor Vehicle Accident $35 Million" [level=2]:
+                - link "Motor Vehicle Accident $35 Million":
+                  - /url: /case-results/#result-2
+                  - generic: Motor Vehicle Accident
+                  - text: $35 Million
+              - paragraph: Largest verdict for surviving adult children in history
+            - generic:
+              - img "Case results media"
+          - group "5 / 9" [ref=e46]:
+            - generic [ref=e47]:
+              - heading "Stabbing Incident $20 Million" [level=2] [ref=e48]:
+                - generic [ref=e49]: Stabbing Incident
+                - text: $20 Million
+              - paragraph [ref=e50]: One of the largest verdicts for a stabbing victim
+            - generic:
+              - img "Case results media"
+          - group "6 / 9":
+            - generic:
+              - heading "Motor Vehicle Accident $8.2 Million" [level=2]:
+                - link "Motor Vehicle Accident $8.2 Million":
+                  - /url: /case-results/#result-5
+                  - generic: Motor Vehicle Accident
+                  - text: $8.2 Million
+              - paragraph: From a $300,000 offer to a multi-million dollar settlement
+            - generic:
+              - img "Case results media"
+          - group "7 / 9":
+            - generic:
+              - heading "Medical Malpractice $25 Million" [level=2]:
+                - generic: Medical Malpractice
+                - text: $25 Million
+              - paragraph: Awarded to a severely injured medical malpractice victim
+            - generic:
+              - img "Case results media"
+          - group "8 / 9":
+            - generic:
+              - heading "Motor Vehicle Accident $18.5 Million" [level=2]:
+                - link "Motor Vehicle Accident $18.5 Million":
+                  - /url: /case-results/#result-3
+                  - generic: Motor Vehicle Accident
+                  - text: $18.5 Million
+              - paragraph: Awarded to a victim who was struck by vehicle and catastrophically injured
+            - generic:
+              - img "Case results media"
+          - group "9 / 9":
+            - generic:
+              - heading "Motor Vehicle Accident $8 Million" [level=2]:
+                - link "Motor Vehicle Accident $8 Million":
+                  - /url: /case-results/#result-6
+                  - generic: Motor Vehicle Accident
+                  - text: $8 Million
+              - paragraph: Settled for 80x more than insurance policy limits
+            - generic:
+              - img "Case results media"
+          - group "1 / 9":
+            - generic:
+              - heading "Surfside Condo Collapse $1.2 Billion" [level=2]:
+                - generic: Surfside Condo Collapse
+                - text: $1.2 Billion
+              - paragraph: Largest single-event settlement in Florida history
+            - generic:
+              - img "Case results media"
+          - group "2 / 9":
+            - generic:
+              - heading "Truck Accident $23 Million" [level=2]:
+                - generic: Truck Accident
+                - text: $23 Million
+              - paragraph: Recovered for crash victim who suffered a mild traumatic brain injury
+            - generic:
+              - img "Case results media"
+        - generic [ref=e52]:
+          - button "Previous slide" [ref=e53] [cursor=pointer]
+          - button "Next slide" [ref=e54] [cursor=pointer]
+      - link "View All Case Results" [ref=e56] [cursor=pointer]:
+        - /url: /case-results/
+    - generic [ref=e60]:
+      - group "1 / 5" [ref=e61]:
+        - link "Opens /about/in-the-news/ credential page in a new tab" [ref=e62] [cursor=pointer]:
+          - /url: "/about/in-the-news/ "
+          - img "The New York Times Logo" [ref=e64]
+      - group "2 / 5" [ref=e65]:
+        - link "Opens /about/in-the-news/ credential page in a new tab" [ref=e66] [cursor=pointer]:
+          - /url: "/about/in-the-news/ "
+      - group "3 / 5" [ref=e68]:
+        - link "Opens /about/in-the-news/ credential page in a new tab" [ref=e69] [cursor=pointer]:
+          - /url: "/about/in-the-news/ "
+          - img "Rolling Stone logo" [ref=e71]
+      - group "4 / 5" [ref=e72]:
+        - link "Opens /about/in-the-news/ credential page in a new tab" [ref=e73] [cursor=pointer]:
+          - /url: "/about/in-the-news/ "
+      - group "5 / 5" [ref=e75]:
+        - link "Opens /about/in-the-news/ credential page in a new tab" [ref=e76] [cursor=pointer]:
+          - /url: "/about/in-the-news/ "
+          - img "ABC logo" [ref=e78]
+      - group "1 / 5" [ref=e79]:
+        - link "Opens /about/in-the-news/ credential page in a new tab" [ref=e80] [cursor=pointer]:
+          - /url: "/about/in-the-news/ "
+          - img "The New York Times Logo" [ref=e82]
+      - group "2 / 5" [ref=e83]:
+        - link "Opens /about/in-the-news/ credential page in a new tab" [ref=e84] [cursor=pointer]:
+          - /url: "/about/in-the-news/ "
+      - group "3 / 5" [ref=e86]:
+        - link "Opens /about/in-the-news/ credential page in a new tab" [ref=e87] [cursor=pointer]:
+          - /url: "/about/in-the-news/ "
+          - img "Rolling Stone logo" [ref=e89]
+      - group "4 / 5" [ref=e90]:
+        - link "Opens /about/in-the-news/ credential page in a new tab" [ref=e91] [cursor=pointer]:
+          - /url: "/about/in-the-news/ "
+      - group "5 / 5" [ref=e93]:
+        - link "Opens /about/in-the-news/ credential page in a new tab" [ref=e94] [cursor=pointer]:
+          - /url: "/about/in-the-news/ "
+          - img "ABC logo" [ref=e96]
+      - group "1 / 5" [ref=e97]:
+        - link "Opens /about/in-the-news/ credential page in a new tab" [ref=e98] [cursor=pointer]:
+          - /url: "/about/in-the-news/ "
+          - img "The New York Times Logo" [ref=e100]
+      - group "2 / 5" [ref=e101]:
+        - link "Opens /about/in-the-news/ credential page in a new tab" [ref=e102] [cursor=pointer]:
+          - /url: "/about/in-the-news/ "
+      - group "3 / 5" [ref=e104]:
+        - link "Opens /about/in-the-news/ credential page in a new tab" [ref=e105] [cursor=pointer]:
+          - /url: "/about/in-the-news/ "
+          - img "Rolling Stone logo" [ref=e107]
+      - group "4 / 5" [ref=e108]:
+        - link "Opens /about/in-the-news/ credential page in a new tab" [ref=e109] [cursor=pointer]:
+          - /url: "/about/in-the-news/ "
+      - group "5 / 5" [ref=e111]:
+        - link "Opens /about/in-the-news/ credential page in a new tab" [ref=e112] [cursor=pointer]:
+          - /url: "/about/in-the-news/ "
+          - img "ABC logo" [ref=e114]
+    - generic [ref=e116]:
+      - heading "Client Testimonials 5 Stars From Over 1000 Reviews" [level=2] [ref=e117]:
+        - generic [ref=e118]: Client Testimonials
+        - text: 5 Stars From Over 1000 Reviews
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - generic [ref=e121]:
+            - heading "“From the first meeting, I was impressed”" [level=3] [ref=e122]
+            - generic [ref=e123]:
+              - paragraph
+              - paragraph [ref=e124]: From the first meeting of Brett Rosen (Goldberg & Rosen) I was impressed. Brett was respectful, kind and extremely knowledgeable. The second time we met he actually came to ...
+              - button "Read More" [ref=e125] [cursor=pointer]
+          - generic [ref=e126]:
+            - heading "“They do it all for you, easing a stressful situation”" [level=3] [ref=e127]
+            - generic [ref=e128]:
+              - paragraph
+              - paragraph [ref=e129]: What an amazing team!! I had the best experience with Angel, Jenna and his team. Very compassionate , easy to work with.. they literally do it all for you which really eases a ...
+              - button "Read More" [ref=e130] [cursor=pointer]
+          - generic [ref=e131]:
+            - heading "“They made me feel valued and prioritized”" [level=3] [ref=e132]
+            - generic [ref=e133]:
+              - paragraph
+              - paragraph [ref=e134]: I cannot thank enough Lisa, Kathleen, and Judd, enough for their incredible support and understanding. Their dedication and expertise were evident every step of the way, making ...
+              - button "Read More" [ref=e135] [cursor=pointer]
+          - generic [ref=e136]:
+            - heading "“The firm gets an A+ all around”" [level=3] [ref=e137]
+            - generic [ref=e138]:
+              - paragraph
+              - paragraph [ref=e139]: This firm gets an A+ all around. From the moment you walk in you are greeted with a smile. Everyone who was involved in my case was extremely professional and responsive. I had ...
+              - button "Read More" [ref=e140] [cursor=pointer]
+          - generic [ref=e141]:
+            - heading "“Relentless in ensuring I received the justice I deserved”" [level=3] [ref=e142]
+            - generic [ref=e143]:
+              - paragraph
+              - paragraph [ref=e144]: LOOK NO FURTHER! This is the team you want on your side!! Judd G. Rosen, Jorge T. Simon, Brett M. Rosen, Mustafa H. Dandashly, Jocelyn A.Santana & Patricia A. Yeatts. They w...
+              - button "Read More" [ref=e145] [cursor=pointer]
+          - generic [ref=e146]:
+            - heading "“Treated me like more than just a client”" [level=3] [ref=e147]
+            - generic [ref=e148]:
+              - paragraph
+              - paragraph [ref=e149]: My attorney Anthony Sariol and his team went above and beyond with my case. I hope I’m never in another accident but I feel safe knowing that I have them if I ever am. The...
+              - button "Read More" [ref=e150] [cursor=pointer]
+          - generic [ref=e151]:
+            - heading "“Mr. Rosen and his team took the case to the highest level”" [level=3] [ref=e152]
+            - generic [ref=e153]:
+              - paragraph
+              - paragraph [ref=e154]: I want to thank the whole team at Goldberg and Rosen and Specially Brett Rosen, Kent Burlington, Gloria Abreu and Maite. My family it’s extremely pleased with the outcome ...
+              - button "Read More" [ref=e155] [cursor=pointer]
+          - generic [ref=e156]:
+            - heading "“Goldberg and Rosen was a breath of fresh air”" [level=3] [ref=e157]
+            - generic [ref=e158]:
+              - paragraph
+              - paragraph [ref=e159]: Goldberg and Rosen was a breath of fresh air after I had to fire my previous attorney for gross negligence in handling my car accident case.
+              - paragraph [ref=e160]: I felt like they really took ...
+              - button "Read More" [ref=e161] [cursor=pointer]
+          - generic [ref=e162]:
+            - heading "“They treated my mothers case like if she was one of their parents!”" [level=3] [ref=e163]
+            - generic [ref=e164]:
+              - paragraph
+              - paragraph [ref=e165]: I would love to thank Goldberg and Rosen for such and amazing experience and their professionalism! From the top to the bottom. They treated my mothers case like if she was one ...
+              - button "Read More" [ref=e166] [cursor=pointer]
+          - generic [ref=e167]:
+            - heading "“I would highly recommend to anyone looking for professional help”" [level=3] [ref=e168]
+            - generic [ref=e169]:
+              - paragraph
+              - paragraph [ref=e170]: My experience with Tyson was great. Tyson made it simple for the whole process. Very knowledgeable and took his time to make sure I was satisfied. Great guy very professional an...
+              - button "Read More" [ref=e171] [cursor=pointer]
+          - generic [ref=e172]:
+            - heading "“We highly recommend your firm!”" [level=3] [ref=e173]
+            - generic [ref=e174]:
+              - paragraph
+              - paragraph [ref=e175]: My husband and I cannot thank you, and your team, enough for the services that you have rendered on our behalf in both of our cases. We are so grateful for your passion, dedicat...
+              - button "Read More" [ref=e176] [cursor=pointer]
+          - generic [ref=e177]:
+            - heading "“Always a pleasure working with them!”" [level=3] [ref=e178]
+            - generic [ref=e179]:
+              - paragraph
+              - paragraph [ref=e180]: The staff are a pleasure to work with but May & Gloria, who I deal with regarding our court-reporting invoices, are especially a pleasure to work with. They are highly knowl...
+              - button "Read More" [ref=e181] [cursor=pointer]
+          - generic [ref=e182]:
+            - heading "“They are of the utmost quality as people and attorneys”" [level=3] [ref=e183]
+            - generic [ref=e184]:
+              - paragraph
+              - paragraph [ref=e185]: Judd Rosen and Kathy Ortega have been superb. They are of the utmost quality as people and attorneys. They have been extremely understanding, responsive, answered all our questi...
+              - button "Read More" [ref=e186] [cursor=pointer]
+          - generic [ref=e187]:
+            - heading "“There was no need to chase after my case’s details”" [level=3] [ref=e188]
+            - generic [ref=e189]:
+              - paragraph
+              - paragraph [ref=e190]: Excellent law firm. Kathleen Ortega assisted with my case and kept me informed each step of the way. She was very professional and informative and I could not have asked for a b...
+              - button "Read More" [ref=e191] [cursor=pointer]
+          - generic [ref=e192]:
+            - heading "“I can’t thank him and the firm enough”" [level=3] [ref=e193]
+            - generic [ref=e194]:
+              - paragraph
+              - paragraph [ref=e195]: I had the pleasure of working with Kent Burlington and I must say he is a consummate professional. He made himself available at all times to answer any and all inquiries at any...
+              - button "Read More" [ref=e196] [cursor=pointer]
+          - generic [ref=e197]:
+            - heading "“Goldberg and Rosen is an exceptional law firm”" [level=3] [ref=e198]
+            - generic [ref=e199]:
+              - paragraph
+              - paragraph [ref=e200]: Goldberg and Rosen is an exceptional law firm with impressive legal talent. Kent Burlington is an up and coming recent addition to the firm, who has already achieved excellent r...
+              - button "Read More" [ref=e201] [cursor=pointer]
+          - generic [ref=e202]:
+            - heading "“I will recommend this firm to all my family and friends”" [level=3] [ref=e203]
+            - generic [ref=e204]:
+              - paragraph
+              - paragraph [ref=e205]: In one instant another person's irresponsibility can affect your personal life and adversely affect your health and personal property. The law firm of Goldberg and Rosen handle...
+              - button "Read More" [ref=e206] [cursor=pointer]
+          - generic [ref=e207]:
+            - heading "“I was fortunate enough to have the very BEST representation!”" [level=3] [ref=e208]
+            - generic [ref=e209]:
+              - paragraph
+              - paragraph [ref=e210]: I had the pleasure of dealing with Patricia Yeatts to help me through my accident. She was highly professional, personable and effective. From the beginning, she patiently guide...
+              - button "Read More" [ref=e211] [cursor=pointer]
+        - generic [ref=e212]:
+          - link "Read More Reviews" [ref=e213] [cursor=pointer]:
+            - /url: /reviews/
+          - generic [ref=e215]:
+            - button "Previous slide"
+            - button "Next slide" [ref=e216] [cursor=pointer]
+    - generic [ref=e218]:
+      - generic [ref=e220]:
+        - img "The attorneys at Goldberg & Rosen" [ref=e223]
+        - img "Attorney helping a client" [ref=e226]
+        - img "Miami skyscrapers" [ref=e229]
+      - generic [ref=e231]:
+        - heading "Who We Are Trial-Tested. Relentless. Results-Driven." [level=2] [ref=e232]:
+          - generic [ref=e233]: Who We Are
+          - text: Trial-Tested. Relentless. Results-Driven.
+        - paragraph [ref=e234]: At Goldberg & Rosen, we are more than just attorneys—we are trial-tested advocates who will stop at nothing to achieve justice for our clients.
+        - paragraph [ref=e235]: "Our team is composed of some of Miami’s most respected and battle-proven trial lawyers, known for going the distance when it matters most. We prepare every case as if it’s going to trial—because that’s how you get results. And whether we’re in the courtroom or at the negotiation table, our mission is unwavering: to secure the best possible outcome for those we represent."
+        - paragraph [ref=e236]: This relentless commitment to justice has led to a long history of record-setting verdicts and life-changing settlements. We invite you to explore the powerful results we’ve achieved—each one a reflection of our dedication, our grit, and our refusal to back down.
+    - heading "For over 50 years, the attorneys in Miami at Goldberg & Rosen have fought with courage and compassion against insurance and large corporations to bring justice to the clients they serve." [level=3] [ref=e240]:
+      - text: For over 50 years, the attorneys in Miami at Goldberg & Rosen have fought with
+      - strong [ref=e241]: courage and compassion
+      - text: against insurance and large corporations to bring justice to the clients they serve.
+    - generic [ref=e244]:
+      - generic:
+        - heading "Managing Partners The Nation’s Prominent Trial Attorneys" [level=2]:
+          - generic: Managing Partners
+          - text: The Nation’s Prominent Trial Attorneys
+      - generic [ref=e245]:
+        - generic [ref=e246]:
+          - img "background imagery" [ref=e251]
+          - generic [ref=e253]:
+            - heading "Managing Partner Judd G. Rosen" [level=2] [ref=e254]:
+              - generic [ref=e255]: Managing Partner
+              - text: Judd G. Rosen
+            - paragraph [ref=e256]: An extremely successful Miami attorney who has taken on and defeated some of the largest insurance companies and corporations in the United States, winning substantial financial settlements for deserving clients.
+            - generic [ref=e257]:
+              - paragraph [ref=e259]: America’s Top 100 High Stakes Litigators
+              - paragraph [ref=e261]: Best Lawyers 2015-2025
+              - paragraph [ref=e263]: Chair of the Florida Bar Grievance Committee
+            - generic [ref=e264]:
+              - link "Read Judds’s Bio" [ref=e265] [cursor=pointer]:
+                - /url: /our-attorneys/judd-g-rosen/
+              - link "Case Results" [ref=e266] [cursor=pointer]:
+                - /url: /case-results/
+        - generic [ref=e267]:
+          - generic [ref=e268]:
+            - img "Brett M. Rosen, Esq." [ref=e271]
+            - img "background imagery" [ref=e273]
+          - generic [ref=e275]:
+            - heading "Managing Partner Brett M. Rosen" [level=2] [ref=e276]:
+              - generic [ref=e277]: Managing Partner
+              - text: Brett M. Rosen
+            - paragraph [ref=e278]: Brett is dedicated to helping individuals fight against large insurance companies and businesses. With a focus on catastrophic injury and wrongful death cases, he has secured over $100 million in verdicts, including a billion-dollar recovery for Surfside collapse victims. Brett’s approach combines strong advocacy, family values, and a deep commitment to justice.
+            - generic [ref=e279]:
+              - paragraph [ref=e281]: Top Personal Injury Lawyer by Daily Business Review
+              - paragraph [ref=e283]: Best Lawyers 2020-2025
+              - paragraph [ref=e285]: Super Lawyers 2017-2025
+            - generic [ref=e286]:
+              - link "Read Brett’s Bio" [ref=e287] [cursor=pointer]:
+                - /url: /our-attorneys/brett-m-rosen/
+              - link "Case Results" [ref=e288] [cursor=pointer]:
+                - /url: /case-results/
+    - generic [ref=e292]:
+      - group "1 / 7" [ref=e293]:
+        - link "Opens https://thenationaltriallawyers.org/ credential page in a new tab" [ref=e294] [cursor=pointer]:
+          - /url: https://thenationaltriallawyers.org/
+      - group "2 / 7" [ref=e296]:
+        - link "Opens https://profiles.superlawyers.com/florida/miami/lawyer/judd-g-rosen/1af10365-484d-438a-adc6-ad892465d40a.html credential page in a new tab" [ref=e297] [cursor=pointer]:
+          - /url: https://profiles.superlawyers.com/florida/miami/lawyer/judd-g-rosen/1af10365-484d-438a-adc6-ad892465d40a.html
+      - group "3 / 7" [ref=e299]:
+        - link "Opens http://www.milliondollarverdictclub.com/ credential page in a new tab" [ref=e300] [cursor=pointer]:
+          - /url: http://www.milliondollarverdictclub.com/
+      - group "4 / 7" [ref=e302]:
+        - link "Opens https://www.trialmasters.com/ credential page in a new tab" [ref=e303] [cursor=pointer]:
+          - /url: https://www.trialmasters.com/
+      - group "5 / 7" [ref=e305]:
+        - link "Opens https://www.justice.org/membership/find-a-member credential page in a new tab" [ref=e306] [cursor=pointer]:
+          - /url: https://www.justice.org/membership/find-a-member
+      - group "6 / 7" [ref=e308]:
+        - link "Opens https://thenationaltriallawyers.org/top-40-about/ credential page in a new tab" [ref=e309] [cursor=pointer]:
+          - /url: https://thenationaltriallawyers.org/top-40-about/
+      - group "7 / 7" [ref=e311]:
+        - link "Opens https://www.litcounsel.org/directory/ credential page in a new tab" [ref=e312] [cursor=pointer]:
+          - /url: https://www.litcounsel.org/directory/
+      - group "1 / 7" [ref=e314]:
+        - link "Opens https://thenationaltriallawyers.org/ credential page in a new tab" [ref=e315] [cursor=pointer]:
+          - /url: https://thenationaltriallawyers.org/
+      - group "2 / 7" [ref=e317]:
+        - link "Opens https://profiles.superlawyers.com/florida/miami/lawyer/judd-g-rosen/1af10365-484d-438a-adc6-ad892465d40a.html credential page in a new tab" [ref=e318] [cursor=pointer]:
+          - /url: https://profiles.superlawyers.com/florida/miami/lawyer/judd-g-rosen/1af10365-484d-438a-adc6-ad892465d40a.html
+      - group "3 / 7" [ref=e320]:
+        - link "Opens http://www.milliondollarverdictclub.com/ credential page in a new tab" [ref=e321] [cursor=pointer]:
+          - /url: http://www.milliondollarverdictclub.com/
+      - group "4 / 7" [ref=e323]:
+        - link "Opens https://www.trialmasters.com/ credential page in a new tab" [ref=e324] [cursor=pointer]:
+          - /url: https://www.trialmasters.com/
+      - group "5 / 7" [ref=e326]:
+        - link "Opens https://www.justice.org/membership/find-a-member credential page in a new tab" [ref=e327] [cursor=pointer]:
+          - /url: https://www.justice.org/membership/find-a-member
+      - group "6 / 7" [ref=e329]:
+        - link "Opens https://thenationaltriallawyers.org/top-40-about/ credential page in a new tab" [ref=e330] [cursor=pointer]:
+          - /url: https://thenationaltriallawyers.org/top-40-about/
+      - group "7 / 7" [ref=e332]:
+        - link "Opens https://www.litcounsel.org/directory/ credential page in a new tab" [ref=e333] [cursor=pointer]:
+          - /url: https://www.litcounsel.org/directory/
+      - group "1 / 7" [ref=e335]:
+        - link "Opens https://thenationaltriallawyers.org/ credential page in a new tab" [ref=e336] [cursor=pointer]:
+          - /url: https://thenationaltriallawyers.org/
+      - group "2 / 7" [ref=e338]:
+        - link "Opens https://profiles.superlawyers.com/florida/miami/lawyer/judd-g-rosen/1af10365-484d-438a-adc6-ad892465d40a.html credential page in a new tab" [ref=e339] [cursor=pointer]:
+          - /url: https://profiles.superlawyers.com/florida/miami/lawyer/judd-g-rosen/1af10365-484d-438a-adc6-ad892465d40a.html
+      - group "3 / 7" [ref=e341]:
+        - link "Opens http://www.milliondollarverdictclub.com/ credential page in a new tab" [ref=e342] [cursor=pointer]:
+          - /url: http://www.milliondollarverdictclub.com/
+      - group "4 / 7" [ref=e344]:
+        - link "Opens https://www.trialmasters.com/ credential page in a new tab" [ref=e345] [cursor=pointer]:
+          - /url: https://www.trialmasters.com/
+      - group "5 / 7" [ref=e347]:
+        - link "Opens https://www.justice.org/membership/find-a-member credential page in a new tab" [ref=e348] [cursor=pointer]:
+          - /url: https://www.justice.org/membership/find-a-member
+      - group "6 / 7" [ref=e350]:
+        - link "Opens https://thenationaltriallawyers.org/top-40-about/ credential page in a new tab" [ref=e351] [cursor=pointer]:
+          - /url: https://thenationaltriallawyers.org/top-40-about/
+      - group "7 / 7" [ref=e353]:
+        - link "Opens https://www.litcounsel.org/directory/ credential page in a new tab" [ref=e354] [cursor=pointer]:
+          - /url: https://www.litcounsel.org/directory/
+    - generic [ref=e357]:
+      - generic [ref=e358]:
+        - heading "Case Types Areas of Practice" [level=2] [ref=e360]:
+          - generic [ref=e361]: Case Types
+          - text: Areas of Practice
+        - paragraph [ref=e363]: At Goldberg & Rosen, we specialize in handling catastrophic personal injury and wrongful death cases. With expertise across a wide range of legal areas, we focus on securing justice for clients in high-stakes situations. Below, you'll find the specific case types we handle, each with the dedication and precision you deserve.
+      - generic [ref=e364]:
+        - generic [ref=e365]:
+          - group "1 / 10" [ref=e366]:
+            - generic [ref=e367]:
+              - heading "Aviation Accidents" [level=3] [ref=e368]:
+                - text: Aviation
+                - generic [ref=e369]: Accidents
+              - generic [ref=e370]:
+                - paragraph [ref=e371]: If you or a loved one has been seriously injured in a commercial airline accident, our legal team is here to help. With decades of experience handling complex aviation litigation, we represent passengers and families impacted by airline crashes. We understand the life-changing impact these events can have and are committed to pursuing the compensation and accountability our clients deserve.
+                - link "More on Aviation Accident Cases" [ref=e373] [cursor=pointer]:
+                  - /url: /aviation-accidents/
+            - img "Practice areas media" [ref=e375]
+          - group "2 / 10" [ref=e376]:
+            - generic [ref=e377]:
+              - heading "Motor Vehicle Cases" [level=3] [ref=e378]:
+                - text: Motor Vehicle
+                - generic [ref=e379]: Cases
+              - generic [ref=e380]:
+                - paragraph [ref=e381]: If you or a loved one was seriously injured in a car accident, truck accident, or motorcycle accident, or you require DUI attorney services, our legal team of top Florida lawyers is here to help. With decades of experience handling motor vehicle cases, we'll make sure you receive the settlement you deserve.
+                - link "More on Motor Vehicle Cases" [ref=e383] [cursor=pointer]:
+                  - /url: /motor-vehicle-cases/
+            - img "Practice areas media" [ref=e385]
+          - group "3 / 10" [ref=e386]:
+            - generic [ref=e387]:
+              - heading "Personal Injury" [level=3] [ref=e388]:
+                - text: Personal
+                - generic [ref=e389]: Injury
+              - generic [ref=e390]:
+                - paragraph [ref=e391]: Personal injury cases can arise from a variety of accidents and incidents, ranging from car crashes to slip-and-fall accidents. At Goldberg & Rosen, we specialize in holding negligent parties accountable for the harm they cause. With a focus on obtaining maximum compensation, we fight aggressively for our clients’ rights, ensuring they receive the justice they deserve.
+                - link "More on Personal Injury Cases" [ref=e393] [cursor=pointer]:
+                  - /url: /personal-injury/
+            - img "Practice areas media" [ref=e395]
+          - group "4 / 10" [ref=e396]:
+            - generic [ref=e397]:
+              - heading "Medical Malpractice" [level=3] [ref=e398]:
+                - text: Medical
+                - generic [ref=e399]: Malpractice
+              - generic [ref=e400]:
+                - paragraph [ref=e401]: Medical malpractice occurs when a medical professional's actions result in patient injury or death. Our experienced legal team knows what it takes to win these lengthy and complex cases, and we won't rest until you've been fully compensated for your damages.
+                - link "More on Medical Malpractice Cases" [ref=e403] [cursor=pointer]:
+                  - /url: /medical-malpractice/
+            - img "Practice areas media" [ref=e405]
+          - group "5 / 10" [ref=e406]:
+            - generic [ref=e407]:
+              - heading "Catastrophic Injury" [level=3] [ref=e408]:
+                - text: Catastrophic
+                - generic [ref=e409]: Injury
+              - generic [ref=e410]:
+                - paragraph [ref=e411]: Catastrophic injuries can have life-altering consequences, impacting your physical, emotional, and financial well-being. At Goldberg & Rosen, we specialize in securing compensation for individuals who've suffered severe injuries from accidents, medical malpractice, or defective products. Our team's aggressive approach and deep legal expertise ensure that we fight relentlessly for the justice and compensation you deserve.
+                - link "More on Catastrophic Injury Cases" [ref=e413] [cursor=pointer]:
+                  - /url: /catastrophic-injuries/
+            - img "Practice areas media" [ref=e415]
+          - group "6 / 10" [ref=e416]:
+            - generic [ref=e417]:
+              - heading "Maritime Cases" [level=3] [ref=e418]:
+                - text: Maritime
+                - generic [ref=e419]: Cases
+              - generic [ref=e420]:
+                - paragraph [ref=e421]: From boating accidents to cruise ship cases, our legal team is well-versed in federal, international, and Florida state maritime laws. As such, our vastly experienced attorneys at Goldberg & Rosen can make sure you're compensated for your medical bills, pain and suffering, and any other damages you may have experienced following an accident at sea.
+                - link "More on Maritime Cases" [ref=e423] [cursor=pointer]:
+                  - /url: /maritime-cases/
+            - img "Practice areas media" [ref=e425]
+          - group "7 / 10" [ref=e426]:
+            - generic [ref=e427]:
+              - heading "Product Liability" [level=3] [ref=e428]:
+                - text: Product
+                - generic [ref=e429]: Liability
+              - generic [ref=e430]:
+                - paragraph [ref=e431]: Consumers should be able to trust that the products and drugs they purchase are safe to use. Unfortunately, many products are poorly designed, improperly manufactured, and inadequately labeled. When powerful corporations endanger consumers in this way, our top Miami attorneys fight to hold them accountable for the safety of their products.
+                - link "More on Product Liability Cases" [ref=e433] [cursor=pointer]:
+                  - /url: /product-liability/
+            - img "Practice areas media" [ref=e435]
+          - group "8 / 10" [ref=e436]:
+            - generic [ref=e437]:
+              - heading "Mass Torts" [level=3] [ref=e438]:
+                - text: Mass
+                - generic [ref=e439]: Torts
+              - generic [ref=e440]:
+                - paragraph [ref=e441]: Mass tort cases involve widespread harm caused by defective products, pharmaceuticals, or environmental disasters. These complex cases require extensive resources and expertise. Goldberg & Rosen has the experience and capability to handle large-scale litigation, representing multiple victims who've suffered harm from the same source. We work tirelessly to hold corporations accountable and ensure victims receive the compensation they deserve.
+                - link "More on Mass Torts Cases" [ref=e443] [cursor=pointer]:
+                  - /url: /mass-torts/
+            - img "Practice areas media" [ref=e445]
+          - group "9 / 10" [ref=e446]:
+            - generic [ref=e447]:
+              - heading "Sexual Abuse" [level=3] [ref=e448]:
+                - text: Sexual
+                - generic [ref=e449]: Abuse
+              - generic [ref=e450]:
+                - paragraph [ref=e451]: Survivors of sexual abuse deserve a legal team that is both compassionate and tenacious. Goldberg & Rosen is committed to providing powerful representation for those who've suffered from sexual abuse, whether in the workplace, schools, or other environments. We fight relentlessly to hold perpetrators and institutions accountable, helping survivors seek justice and the compensation they deserve.
+                - link "More on Sexual Abuse Cases" [ref=e453] [cursor=pointer]:
+                  - /url: /sexual-battery-assault/
+            - img "Practice areas media" [ref=e455]
+          - group "10 / 10" [ref=e456]:
+            - generic [ref=e457]:
+              - heading "Wrongful Death" [level=3] [ref=e458]:
+                - text: Wrongful
+                - generic [ref=e459]: Death
+              - generic [ref=e460]:
+                - paragraph [ref=e461]: The loss of a loved one due to another person's negligence or violence is devastating for those left behind. Our legal team of Miami attorneys at Goldberg & Rosen will work relentlessly to achieve the full settlement the surviving family members deserve, so they are financially taken care of moving forward.
+                - link "More on Wrongful Death Cases" [ref=e463] [cursor=pointer]:
+                  - /url: /wrongful-death/
+            - img "Practice areas media" [ref=e465]
+        - generic [ref=e466]:
+          - link "View All Areas of Practice" [ref=e468] [cursor=pointer]:
+            - /url: /practice-areas/
+          - generic [ref=e471]:
+            - button "Previous slide" [disabled]
+            - button "Next slide" [ref=e472] [cursor=pointer]
+    - generic [ref=e475]:
+      - heading "Our mission is not only to achieve justice for victims, but also to ensure that these horrible incidents don't happen to anyone else." [level=3] [ref=e476]
+      - text: — Judd Rosen
+    - generic [ref=e478]:
+      - generic [ref=e479]:
+        - generic [ref=e481]:
+          - heading "Exceptional Service & Results The Goldberg & Rosen Difference" [level=2] [ref=e482]:
+            - generic [ref=e483]: Exceptional Service & Results
+            - text: The Goldberg & Rosen Difference
+          - paragraph [ref=e484]: At Goldberg & Rosen in Miami, you're far more than just a client — you're a member of the family. As such, our entire team goes above and beyond to ensure you receive the highest level of service possible. The lead attorney and paralegal exclusively assigned to your case are always available to answer any questions you may have, and we encourage you to call the office whenever you're in need of guidance or simply would like an update on your case's progress. We want you to focus on healing - we will deal with the rest, including any media coverage, doctor appointment coordination, and negotiating.
+        - generic [ref=e485]:
+          - heading "You're far more than just a client." [level=3] [ref=e486]
+          - generic [ref=e487]:
+            - paragraph [ref=e488]: In addition to providing impeccable client service, we're equally committed to winning cases. As such, our managing partners are personally responsible for each and every case our office handles. Though this is not a common occurrence among leading law firms like ours, it's a critical part of the way we operate because it allows our clients to reap the benefits of our partners' vast knowledge and decades of experience. We're also known for thinking outside of the box to identify highly effective legal strategies other firms may overlook, and we use the latest state-of-the-art technology to argue your case and ensure you receive the fair and just settlement you deserve.
+            - paragraph [ref=e489]: In 2013, the Daily Business Review recognized fourteen attorneys for their excellence, naming them finalists for the honor of the most effective personal injury lawyers in South Florida. Included as members of that honorable group are our very own Brett Rosen and Judd Rosen.
+            - paragraph [ref=e490]: "There was a rigorous selection process of over 80 attorneys for this honor, all of whom were measured on one critical benchmark: the results they are able to obtain for their clients. After a three-month review that focused on both the outcomes and the complexity of their cases, the editors at the Daily Business Review came to the same conclusion our clients have known for years. They recognized Brett Rosen and Judd Rosen as among the most effective attorneys in South Florida, thanks to their ability to win cases and obtain the best possible results for their clients."
+          - link "Continue Reading" [ref=e491] [cursor=pointer]:
+            - /url: "#"
+      - img "Miami office photo" [ref=e493]
+    - generic [ref=e495]:
+      - heading "In The News" [level=2]
+      - generic [ref=e496]:
+        - generic [ref=e497]:
+          - group "3 / 3":
+            - generic:
+              - generic:
+                - generic:
+                  - img "news logo"
+                - heading "Fort Lauderdale crane collapse victim seeks over $50M in damages" [level=3]
+                - paragraph: Castillo’s attorney, Judd Rosen, said his client, a mother of four children, is also seeking answers and accountability. “We’ll be sending our depositions to make sure it doesn’t happen again,” he said.
+                - link "Read Article (opens in a new tab)":
+                  - /url: https://therealdeal.com/miami/2024/04/26/fort-lauderdale-crane-collapse-victim-seeks-over-50m/
+                  - text: Read Article
+                  - generic: (opens in a new tab)
+            - generic: Graphics by The Real Deal
+            - generic:
+              - img "news media"
+          - group "1 / 3" [ref=e498]:
+            - generic [ref=e500]:
+              - img "news logo" [ref=e502]
+              - heading "The ‘Miracle Boy’ of Surfside shares his story of surviving the condo collapse - and rebuilding his life" [level=3] [ref=e503]
+              - paragraph [ref=e504]: Sixteen-year-old Jonah Handler opens up about his rescue from the rubble, a year of balancing trauma with hope - and how he became ‘the key witness’ to a billion-dollar settlement.
+              - link "Read Article (opens in a new tab)" [ref=e505] [cursor=pointer]:
+                - /url: https://www.rollingstone.com/culture/culture-features/surfside-condo-collapse-jonah-handler-survivor-lawsuit-1372434/
+                - text: Read Article
+                - generic [ref=e506]: (opens in a new tab)
+            - generic: Photo by Ysanya Pérez for Rolling Stone
+            - img "news media" [ref=e508]
+          - group "2 / 3":
+            - generic:
+              - generic:
+                - generic:
+                  - img "news logo"
+                - heading "Plane that crash-landed at Miami airport had previous landing gear problems, lawsuit says" [level=3]
+                - paragraph: “We have seen firsthand the severity of their injuries and trauma. We believe this was a preventable incident for which RED Air needs to be held accountable,” Kent Burlington of Goldberg & Rosen
+                - link "Read Article (opens in a new tab)":
+                  - /url: https://www.miamiherald.com/news/local/community/miami-dade/article263006848.html
+                  - text: Read Article
+                  - generic: (opens in a new tab)
+            - generic: Photo by Pedro Portal, Miami Herald
+            - generic:
+              - img "news media"
+          - group "3 / 3":
+            - generic:
+              - generic:
+                - generic:
+                  - img "news logo"
+                - heading "Fort Lauderdale crane collapse victim seeks over $50M in damages" [level=3]
+                - paragraph: Castillo’s attorney, Judd Rosen, said his client, a mother of four children, is also seeking answers and accountability. “We’ll be sending our depositions to make sure it doesn’t happen again,” he said.
+                - link "Read Article (opens in a new tab)":
+                  - /url: https://therealdeal.com/miami/2024/04/26/fort-lauderdale-crane-collapse-victim-seeks-over-50m/
+                  - text: Read Article
+                  - generic: (opens in a new tab)
+            - generic: Graphics by The Real Deal
+            - generic:
+              - img "news media"
+          - group "1 / 3":
+            - generic:
+              - generic:
+                - generic:
+                  - img "news logo"
+                - heading "The ‘Miracle Boy’ of Surfside shares his story of surviving the condo collapse - and rebuilding his life" [level=3]
+                - paragraph: Sixteen-year-old Jonah Handler opens up about his rescue from the rubble, a year of balancing trauma with hope - and how he became ‘the key witness’ to a billion-dollar settlement.
+                - link "Read Article (opens in a new tab)":
+                  - /url: https://www.rollingstone.com/culture/culture-features/surfside-condo-collapse-jonah-handler-survivor-lawsuit-1372434/
+                  - text: Read Article
+                  - generic: (opens in a new tab)
+            - generic: Photo by Ysanya Pérez for Rolling Stone
+            - generic:
+              - img "news media"
+        - generic [ref=e509]:
+          - generic [ref=e510]:
+            - button "Go to slide 1" [ref=e511] [cursor=pointer]
+            - button "Go to slide 2" [ref=e512] [cursor=pointer]
+            - button "Go to slide 3" [ref=e513] [cursor=pointer]
+          - generic [ref=e514]:
+            - button "Previous slide" [ref=e515] [cursor=pointer]
+            - button "Next slide" [ref=e516] [cursor=pointer]
+    - generic [ref=e523]:
+      - heading "For Referring Attorneys Respected by Attorneys. Relied on Nationwide." [level=2] [ref=e524]:
+        - generic [ref=e525]: For Referring Attorneys
+        - text: Respected by Attorneys. Relied on Nationwide.
+      - paragraph [ref=e526]: At Goldberg & Rosen, we're the firm attorneys trust when the outcome matters most - whether referring a catastrophic case in Florida or partnering on high-stakes litigation nationwide. We bring elite trial skill, concierge-level communication, and a proven record of results to every case and every co-counsel relationship.
+      - heading "The trial team you want when your client’s future is on the line." [level=3] [ref=e527]
+      - generic [ref=e528]:
+        - generic [ref=e529]:
+          - heading "Trial Firepower" [level=4] [ref=e530]
+          - paragraph [ref=e531]: We’re not afraid of the courtroom — we seek it out.
+        - generic [ref=e532]:
+          - heading "Boutique Approach" [level=4] [ref=e533]
+          - paragraph [ref=e534]: Your client gets direct partner attention — no hand-offs, no drop-offs.
+        - generic [ref=e535]:
+          - heading "Co-Counsel Ready" [level=4] [ref=e536]
+          - paragraph [ref=e537]: Licensed in Florida, Washington D.C. and Washington State. Trusted across all 50 states.
+        - generic [ref=e538]:
+          - heading "Reputation Matters" [level=4] [ref=e539]
+          - paragraph [ref=e540]: When our name is on the case, defense firms take notice.
+      - link "Refer a Case" [ref=e542] [cursor=pointer]:
+        - /url: /attorney-referrals/
+    - generic [ref=e545]:
+      - heading "We do whatever it takes within the law to win your case. We don't hold back." [level=3] [ref=e546]
+      - text: — Brett Rosen
+    - img "Laughing child in front of Miami skyscrapers" [ref=e550]
+  - contentinfo [ref=e562]:
+    - generic [ref=e563]:
+      - generic [ref=e564]:
+        - heading "Our Locations" [level=2] [ref=e565]: Locations
+        - generic [ref=e566]:
+          - link "One Biscayne Tower 2 S Biscayne Blvd. STE 3650, Miami, FL 33131 opens in new window" [ref=e568] [cursor=pointer]:
+            - /url: https://maps.app.goo.gl/X1ekhDFH9r1MaDP38
+            - heading "One Biscayne Tower" [level=2] [ref=e569]
+            - paragraph [ref=e570]:
+              - text: 2 S Biscayne Blvd. STE 3650,
+              - text: Miami, FL 33131
+            - generic [ref=e571]: opens in new window
+          - generic [ref=e572]:
+            - heading "Venture X Naples" [level=2] [ref=e573]
+            - paragraph [ref=e574]:
+              - text: 4850 Tamiami Trail North, Suite 301,
+              - text: Naples, FL 34103
+        - generic [ref=e575]:
+          - heading "Contact Us" [level=2] [ref=e576]: Contact
+          - link "Call Goldberg & Rosen Trial Lawyers on the phone at 888-314-0906" [ref=e577] [cursor=pointer]:
+            - /url: tel:+18883140906
+            - generic [ref=e578]: Call Goldberg & Rosen Trial Lawyers on the phone at
+            - generic [ref=e579]: 888-314-0906
+      - link "Goldberg & Rosen logo" [ref=e581] [cursor=pointer]:
+        - /url: /
+        - img "Goldberg & Rosen logo" [ref=e583]
+      - generic [ref=e585]:
+        - 'link "Goldberg & Rosen Trial Lawyers reviews: 4.9 Stars from 1000 Reviews      (Opens in a new tab)" [ref=e587] [cursor=pointer]':
+          - /url: https://www.google.com/search?gs_ssp=eJzj4tZP1zcsqSqrSE4uNmC0UjWosLBIsUwyszA0t0hOMU9KMrYyqDA0TU5KS7VMS0qxNDc3M0rxkkjPz0lJSi1KV0jMS1Eoyi9OzVPIzUzMzQQArv8Y6g&q=goldberg+and+rosen+miami&rlz=1C5CHFA_enUS1119US1123&oq=goldberg+and+rosen+&gs_lcrp=EgZjaHJvbWUqDQgBEC4YrwEYxwEYgAQyBggAEEUYOTINCAEQLhivARjHARiABDIHCAIQABiABDIHCAMQABiABDIICAQQABgWGB4yBggFEEUYPDIGCAYQRRg8MgYIBxBFGDzSAQg2NzQ2ajBqNKgCALACAQ&sourceid=chrome&ie=UTF-8#lrd=0x88d9b68178cd7bb3:0x15cbfe9fbd97762d,1
+          - paragraph [ref=e588]: "Goldberg & Rosen Trial Lawyers reviews:"
+          - paragraph [ref=e589]: 4.9 Stars from 1000 Reviews
+          - generic [ref=e590]:     
+          - paragraph [ref=e591]: (Opens in a new tab)
+        - generic [ref=e592]:
+          - heading "Stay Connected" [level=2] [ref=e593]
+          - menu [ref=e594]:
+            - menuitem "Goldberg & Rosen Trial Lawyers on Instagram opens in a new tab" [ref=e595]:
+              - link "Goldberg & Rosen Trial Lawyers on Instagram opens in a new tab" [ref=e596] [cursor=pointer]:
+                - /url: https://www.instagram.com/goldbergandrosen/
+            - menuitem "Goldberg & Rosen Trial Lawyers on Facebook opens in a new tab" [ref=e598]:
+              - link "Goldberg & Rosen Trial Lawyers on Facebook opens in a new tab" [ref=e599] [cursor=pointer]:
+                - /url: https://www.facebook.com/GoldbergAndRosen
+            - menuitem "Goldberg & Rosen Trial Lawyers on Linkedin opens in a new tab" [ref=e601]:
+              - link "Goldberg & Rosen Trial Lawyers on Linkedin opens in a new tab" [ref=e602] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/goldbergandrosen/
+    - generic [ref=e605]:
+      - paragraph [ref=e607]: © Goldberg & Rosen Trial Lawyers. All Rights Reserved.
+      - paragraph [ref=e609]:
+        - link "Terms & Conditions" [ref=e610] [cursor=pointer]:
+          - /url: /terms-and-conditions/
+        - link "Privacy Policy" [ref=e611] [cursor=pointer]:
+          - /url: /privacy-policy/
+        - link "Sitemap" [ref=e612] [cursor=pointer]:
+          - /url: /sitemap/
+  - generic [ref=e616]:
+    - strong [ref=e617]: "Accessibility:"
+    - text: If you are vision-impaired or have some other impairment covered by the Americans with Disabilities Act or a similar law, and you wish to discuss potential accommodations related to using this website, please contact our Accessibility Manager at
+    - link "888-314-0906" [ref=e618] [cursor=pointer]:
+      - /url: tel:+18883140906
+    - text: .
+  - button "Contact Us" [ref=e620] [cursor=pointer]

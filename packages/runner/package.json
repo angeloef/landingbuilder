@@ -1,0 +1,27 @@
+{
+  "name": "@lpb/runner",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "cli": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@lpb/contracts": "workspace:*",
+    "@lpb/worker-research": "workspace:*",
+    "@lpb/worker-copy": "workspace:*",
+    "@lpb/worker-brand": "workspace:*",
+    "@lpb/worker-assembly": "workspace:*",
+    "@lpb/validation": "workspace:*",
+    "@lpb/presentation": "workspace:*",
+    "@lpb/orchestrator": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5.4.0",
+    "tsx": "^4.7.0",
+    "vitest": "^1.6.0"
+  }
+}

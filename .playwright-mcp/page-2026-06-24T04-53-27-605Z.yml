@@ -1,0 +1,77 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - img "Fachada de tribunales con columnas clásicas" [ref=e3]
+    - generic [ref=e5]:
+      - generic "Monograma del estudio" [ref=e6]:
+        - img [ref=e7]:
+          - generic [ref=e9]: KO
+      - paragraph [ref=e10]: Estudio Jurídico · Oberá
+      - heading "Estudio Jurídico Dr. Dardo Koziarski — Asesoramiento jurídico integral en Oberá" [level=1] [ref=e11]
+      - paragraph [ref=e12]: Acompañamiento profesional y cercano para particulares y empresas de Oberá y la región, con trato directo y compromiso en cada caso.
+      - link "Solicitar una consulta" [ref=e13] [cursor=pointer]:
+        - /url: "#contacto"
+  - generic [ref=e15]:
+    - paragraph [ref=e16]: Asesoramiento
+    - heading "Áreas de Práctica" [level=2] [ref=e17]
+    - list [ref=e18]:
+      - listitem [ref=e19]:
+        - img [ref=e20]
+        - generic [ref=e22]: Derecho Civil
+      - listitem [ref=e23]:
+        - img [ref=e24]
+        - generic [ref=e26]: Derecho de Familia
+      - listitem [ref=e27]:
+        - img [ref=e28]
+        - generic [ref=e30]: Derecho Laboral
+      - listitem [ref=e31]:
+        - img [ref=e32]
+        - generic [ref=e34]: Derecho Comercial
+      - listitem [ref=e35]:
+        - img [ref=e36]
+        - generic [ref=e38]: Sucesiones
+      - listitem [ref=e39]:
+        - img [ref=e40]
+        - generic [ref=e42]: Derecho Penal
+  - generic [ref=e43]:
+    - img "Biblioteca jurídica" [ref=e44]
+    - generic [ref=e46]:
+      - paragraph [ref=e47]: El Estudio
+      - heading "Asesoramiento con compromiso y cercanía" [level=2] [ref=e48]
+      - paragraph [ref=e49]: En Estudio Jurídico Dr. Dardo Koziarski acompañamos a cada cliente con atención personalizada en Oberá y la región, con trato directo y seguimiento de cada caso.
+      - generic [ref=e50]:
+        - article [ref=e51]:
+          - img [ref=e53]
+          - heading "Trato directo" [level=3] [ref=e55]
+          - paragraph [ref=e56]: Hablás directamente con el profesional a cargo, sin intermediarios.
+        - article [ref=e57]:
+          - img [ref=e59]
+          - heading "Enfoque integral" [level=3] [ref=e61]
+          - paragraph [ref=e62]: Analizamos cada situación en su contexto, con seguimiento de todo el proceso.
+        - article [ref=e63]:
+          - img [ref=e65]
+          - heading "Cercanía regional" [level=3] [ref=e68]
+          - paragraph [ref=e69]: Atención a clientes de la ciudad y de toda la región.
+  - generic [ref=e71]:
+    - heading "Contacto" [level=2] [ref=e72]
+    - link "03755 23-1650" [ref=e74] [cursor=pointer]:
+      - /url: tel:03755231650
+      - img [ref=e76]
+      - generic [ref=e78]: 03755 23-1650
+  - contentinfo [ref=e79]:
+    - generic [ref=e80]:
+      - generic [ref=e81]:
+        - generic [ref=e82]:
+          - paragraph [ref=e83]: Estudio Jurídico Dr. Dardo Koziarski
+          - paragraph [ref=e84]: Oberá, Misiones — Argentina
+          - paragraph [ref=e85]: Tel. 03755 23-1650
+        - generic [ref=e86]:
+          - paragraph [ref=e87]: Áreas
+          - list [ref=e88]:
+            - listitem [ref=e89]: Derecho Civil
+            - listitem [ref=e90]: Derecho de Familia
+            - listitem [ref=e91]: Derecho Laboral
+            - listitem [ref=e92]: Derecho Comercial
+            - listitem [ref=e93]: Sucesiones
+            - listitem [ref=e94]: Derecho Penal
+      - paragraph [ref=e95]: La información de este sitio tiene carácter general y no constituye asesoramiento legal para un caso concreto. Consulte a un profesional matriculado.
+      - paragraph [ref=e96]: © 2026 Estudio Jurídico Dr. Dardo Koziarski. Todos los derechos reservados.

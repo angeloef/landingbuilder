@@ -1,0 +1,14 @@
+{
+  "mission_id": "m3-en-cola",
+  "estado": "en_cola",
+  "milestone_actual": 0,
+  "presupuesto": {
+    "tokens_max": 200000,
+    "tokens_usados": 50000,
+    "usd_max": 4.0
+  },
+  "features": [],
+  "validaciones": [],
+  "follow_up_features": [],
+  "handoffs": []
+}

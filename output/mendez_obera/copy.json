@@ -1,0 +1,26 @@
+{
+  "mission_id": "mendez_obera",
+  "hero": {
+    "titulo": "Estudio Jurídico Méndez",
+    "subtitulo": "Asesoramiento legal integral en Oberá, Misiones",
+    "cta_texto": "Consultas al 03755 34-2628"
+  },
+  "areas_practica": {
+    "titulo": "Áreas de Práctica",
+    "items": [
+      "Derecho Civil",
+      "Derecho Comercial",
+      "Derecho de Familia",
+      "Derecho Laboral"
+    ]
+  },
+  "contacto": {
+    "titulo": "Contactanos",
+    "telefono": "03755 34-2628",
+    "whatsapp": "03755 34-2628"
+  },
+  "meta": {
+    "title": "Estudio Jurídico Méndez | Abogados en Oberá, Misiones",
+    "description": "Estudio Jurídico Méndez, con sede en Oberá, Misiones. Especialistas en Derecho Civil, Comercial, de Familia y Laboral. Consultas al 03755 34-2628."
+  }
+}

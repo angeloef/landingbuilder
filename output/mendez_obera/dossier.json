@@ -1,0 +1,52 @@
+{
+  "mission_id": "mendez_obera",
+  "entidad": {
+    "nombre": {
+      "valor": "Estudio Juridico Mendez",
+      "clase": "VERIFICADO-OBLIG",
+      "source": "maps_scrape",
+      "confidence": 0.98,
+      "fecha": "2026-06-24"
+    },
+    "tipo": {
+      "valor": "Estudio Jurídico",
+      "clase": "VERIFICADO-OPC",
+      "source": "inferido",
+      "confidence": 0.7,
+      "fecha": "2026-06-24"
+    }
+  },
+  "ubicacion": {
+    "ciudad": {
+      "valor": "N3360 Oberá",
+      "clase": "VERIFICADO-OBLIG",
+      "source": "maps_scrape",
+      "confidence": 0.9,
+      "fecha": "2026-06-24"
+    },
+    "direccion": {
+      "valor": "Chaco 592, N3360 Oberá, Misiones",
+      "clase": "VERIFICADO-OPC",
+      "source": "maps_scrape",
+      "confidence": 0.98,
+      "fecha": "2026-06-24"
+    }
+  },
+  "contacto": {
+    "telefono": {
+      "valor": "03755 34-2628",
+      "clase": "VERIFICADO-OPC",
+      "source": "maps_scrape",
+      "confidence": 0.95,
+      "fecha": "2026-06-24"
+    }
+  },
+  "place_id": {
+    "valor": "8864811361343548111",
+    "clase": "VERIFICADO-OPC",
+    "source": "maps_scrape",
+    "confidence": 1,
+    "fecha": "2026-06-24"
+  },
+  "estado_web": "sin_web"
+}

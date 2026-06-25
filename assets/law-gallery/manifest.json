@@ -1,0 +1,17 @@
+{
+  "name": "Law-firm stock gallery",
+  "license": "Unsplash License (free for commercial & non-commercial use, no attribution required) — https://unsplash.com/license",
+  "note": "URLs verified 200 OK on 2026-06-24. Append Unsplash params, e.g. ?w=1600&q=70&auto=format&fit=crop. Re-check with scripts/check-gallery.sh.",
+  "images": [
+    { "id": "photo-1505664194779-8beaceb93744", "category": "heritage", "alt": "Bustos clásicos junto a una biblioteca jurídica", "url": "https://images.unsplash.com/photo-1505664194779-8beaceb93744" },
+    { "id": "photo-1589829545856-d10d557cf95f", "category": "justice", "alt": "Estatua de la justicia con balanza", "url": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f" },
+    { "id": "photo-1568667256549-094345857637", "category": "library", "alt": "Biblioteca jurídica con tomos de leyes", "url": "https://images.unsplash.com/photo-1568667256549-094345857637" },
+    { "id": "photo-1521587760476-6c12a4b040da", "category": "library", "alt": "Estantería con libros de derecho", "url": "https://images.unsplash.com/photo-1521587760476-6c12a4b040da" },
+    { "id": "photo-1521791136064-7986c2920216", "category": "handshake", "alt": "Apretón de manos profesional tras un acuerdo", "url": "https://images.unsplash.com/photo-1521791136064-7986c2920216" },
+    { "id": "photo-1497366216548-37526070297c", "category": "office_interior", "alt": "Interior de oficina profesional", "url": "https://images.unsplash.com/photo-1497366216548-37526070297c" },
+    { "id": "photo-1524758631624-e2822e304c36", "category": "office_desk", "alt": "Escritorio de estudio jurídico con documentos", "url": "https://images.unsplash.com/photo-1524758631624-e2822e304c36" },
+    { "id": "photo-1450101499163-c8848c66ca85", "category": "desk_detail", "alt": "Firma de documentos legales con lapicera", "url": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85" },
+    { "id": "photo-1556761175-5973dc0f32e7", "category": "meeting", "alt": "Reunión de asesoramiento profesional", "url": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7" },
+    { "id": "photo-1486406146926-c627a92ad1ab", "category": "building", "alt": "Edificio corporativo moderno", "url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab" }
+  ]
+}

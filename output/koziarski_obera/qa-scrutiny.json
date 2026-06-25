@@ -1,0 +1,21 @@
+{
+  "mission_id": "koziarski_obera",
+  "validator": "scrutiny",
+  "status": "pass",
+  "modelo": "deepseek-v4-flash",
+  "assertions_falladas": [],
+  "issues": [
+    "Dossier schema OK",
+    "Copy schema OK",
+    "Tokens schema OK",
+    "Mockup HTML appears valid",
+    "All dossier fields are VERIFICADO"
+  ],
+  "comandos": [
+    {
+      "cmd": "scrutiny:validate koziarski_obera",
+      "exit": 0
+    }
+  ],
+  "respeto_procedimientos": true
+}

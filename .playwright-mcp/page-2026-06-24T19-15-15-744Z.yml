@@ -1,0 +1,132 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation "Principal" [ref=e3]:
+      - link "Estudio Jurídico Riegel — inicio" [ref=e4] [cursor=pointer]:
+        - /url: "#inicio"
+        - generic [ref=e5]: R
+        - generic [ref=e6]:
+          - text: Riegel & Asoc.
+          - generic [ref=e7]: Estudio Jurídico · Oberá
+      - generic [ref=e8]:
+        - link "Áreas" [ref=e9] [cursor=pointer]:
+          - /url: "#areas"
+        - link "Enfoque" [ref=e10] [cursor=pointer]:
+          - /url: "#enfoque"
+        - link "El estudio" [ref=e11] [cursor=pointer]:
+          - /url: "#estudio"
+        - link "Contacto" [ref=e12] [cursor=pointer]:
+          - /url: "#contacto"
+      - link "Solicitar consulta" [ref=e13] [cursor=pointer]:
+        - /url: "#contacto"
+  - main [ref=e14]:
+    - generic [ref=e15]:
+      - img "Biblioteca jurídica con tomos de leyes" [ref=e16]
+      - generic [ref=e17]:
+        - paragraph [ref=e18]: Oberá · Misiones
+        - heading "Defensa jurídica seria y cercana." [level=1] [ref=e19]:
+          - text: Defensa jurídica
+          - emphasis [ref=e20]: seria y cercana
+          - text: .
+        - paragraph [ref=e21]: Un estudio con práctica en derecho laboral, civil, penal y previsional. Acompañamos a las personas y familias de Oberá en cada instancia, con criterio y compromiso.
+        - generic [ref=e22]:
+          - link "Solicitar una consulta" [ref=e23] [cursor=pointer]:
+            - /url: "#contacto"
+          - link "Ver áreas de práctica" [ref=e24] [cursor=pointer]:
+            - /url: "#areas"
+        - generic [ref=e25]:
+          - generic [ref=e26]: H. Larrea 844 · Oberá, Misiones
+          - generic [ref=e27]: Laboral · Civil · Penal · Previsional
+    - generic [ref=e29]:
+      - generic [ref=e30]:
+        - paragraph [ref=e31]: Áreas de práctica
+        - heading "Cuatro especialidades, un mismo compromiso." [level=2] [ref=e32]
+        - paragraph [ref=e33]: Concentramos la práctica en las materias que más afectan el día a día de las personas y los trabajadores de la región.
+      - generic [ref=e34]:
+        - generic [ref=e35]:
+          - article [ref=e36]:
+            - img [ref=e38]
+            - heading "Derecho Laboral" [level=3] [ref=e40]
+            - paragraph [ref=e41]: Despidos, reclamos y accidentes de trabajo. Defensa de los derechos del trabajador.
+          - article [ref=e42]:
+            - img [ref=e44]
+            - heading "Derecho Civil" [level=3] [ref=e46]
+            - paragraph [ref=e47]: Contratos, daños, sucesiones y conflictos de propiedad con seguimiento integral.
+          - article [ref=e48]:
+            - img [ref=e50]
+            - heading "Derecho Penal" [level=3] [ref=e52]
+            - paragraph [ref=e53]: Defensa penal con intervención estratégica y acompañamiento en cada etapa del proceso.
+          - article [ref=e54]:
+            - img [ref=e56]
+            - heading "Previsional" [level=3] [ref=e59]
+            - paragraph [ref=e60]: Jubilaciones, pensiones y trámites previsionales con asesoramiento claro.
+        - generic [ref=e61]:
+          - img "Firma de documentos legales con lapicera" [ref=e62]
+          - generic [ref=e63]: Atención personalizada en cada expediente
+    - generic [ref=e64]:
+      - img "Bustos clásicos junto a una biblioteca jurídica" [ref=e65]
+      - generic [ref=e66]:
+        - paragraph [ref=e67]: El enfoque
+        - paragraph [ref=e68]:
+          - text: Cada caso merece
+          - emphasis [ref=e69]: tiempo, criterio y una estrategia propia
+          - text: .
+        - generic [ref=e70]:
+          - generic [ref=e71]:
+            - generic [ref=e72]: Cercanía
+            - paragraph [ref=e73]: Un trato directo y humano, sin tecnicismos que distancien al cliente del proceso.
+          - generic [ref=e74]:
+            - generic [ref=e75]: Criterio
+            - paragraph [ref=e76]: Análisis riguroso de cada expediente para definir la mejor estrategia posible.
+          - generic [ref=e77]:
+            - generic [ref=e78]: Compromiso
+            - paragraph [ref=e79]: Acompañamiento sostenido hasta la resolución, informando en cada instancia.
+    - generic [ref=e81]:
+      - img "Escritorio de estudio jurídico con documentos" [ref=e83]
+      - generic [ref=e84]:
+        - paragraph [ref=e85]: El estudio
+        - heading "Estudio Jurídico Riegel & Asociados" [level=2] [ref=e86]
+        - paragraph [ref=e87]: Un estudio jurídico de Oberá dedicado a brindar asesoramiento y patrocinio en derecho laboral, civil, penal y previsional. Combinamos rigor profesional con un trato cercano para acompañar a cada persona que confía su caso.
+        - paragraph [ref=e88]:
+          - img [ref=e89]
+          - text: H. Larrea 844 — Oberá, Misiones
+    - generic [ref=e92]:
+      - img "Edificio corporativo moderno" [ref=e93]
+      - generic [ref=e94]:
+        - generic [ref=e95]:
+          - paragraph [ref=e96]: Contacto
+          - heading "Conversemos sobre tu caso." [level=2] [ref=e97]
+          - paragraph [ref=e98]: Acercanos tu situación y coordinamos una consulta para evaluar los pasos a seguir.
+          - generic [ref=e99]:
+            - generic [ref=e100]:
+              - img [ref=e102]
+              - generic [ref=e105]:
+                - generic [ref=e106]: Estudio
+                - text: H. Larrea 844 — Oberá, Misiones
+            - generic [ref=e107]:
+              - img [ref=e109]
+              - generic [ref=e111]:
+                - generic [ref=e112]: Teléfono
+                - text: A confirmar con el estudio
+        - generic [ref=e113]:
+          - heading "Solicitar una consulta" [level=3] [ref=e114]
+          - paragraph [ref=e115]: Coordiná una entrevista para analizar tu caso con la atención que merece.
+          - link "Cómo llegar al estudio" [ref=e116] [cursor=pointer]:
+            - /url: "#estudio"
+  - contentinfo [ref=e117]:
+    - generic [ref=e118]:
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - generic [ref=e121]: R
+          - generic [ref=e122]:
+            - text: Riegel & Asoc.
+            - generic [ref=e123]: Estudio Jurídico · Oberá
+        - generic [ref=e124]:
+          - link "Áreas" [ref=e125] [cursor=pointer]:
+            - /url: "#areas"
+          - link "Enfoque" [ref=e126] [cursor=pointer]:
+            - /url: "#enfoque"
+          - link "El estudio" [ref=e127] [cursor=pointer]:
+            - /url: "#estudio"
+          - link "Contacto" [ref=e128] [cursor=pointer]:
+            - /url: "#contacto"
+      - paragraph [ref=e129]: "© 2026 Estudio Jurídico Riegel & Asoc. — H. Larrea 844, Oberá, Misiones. Áreas de práctica: laboral, civil, penal y previsional. Este sitio tiene fines informativos y no constituye asesoramiento legal ni genera relación profesional; cada caso requiere una consulta particular. Datos de contacto a confirmar con el estudio."

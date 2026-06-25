@@ -1,0 +1,11 @@
+{
+  "mission_id": "drossler_barbaro_obera",
+  "published": true,
+  "url": "https://landing.example.com/drossler_barbaro_obera",
+  "screenshotPath": "/tmp/drossler_barbaro_obera_screenshot.png",
+  "pdfPath": "/tmp/drossler_barbaro_obera_landing.pdf",
+  "smokeTest": {
+    "page_loads": true,
+    "cta_valid": true
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "mission_id": "koziarski_obera",
+  "entidad": {
+    "nombre": {
+      "valor": "Estudio Jurídico Dr. Dardo Koziarski",
+      "clase": "VERIFICADO-OBLIG",
+      "source": "maps_scrape",
+      "confidence": 0.98,
+      "fecha": "2026-06-24"
+    },
+    "tipo": {
+      "valor": "Estudio Jurídico",
+      "clase": "VERIFICADO-OPC",
+      "source": "inferido",
+      "confidence": 0.7,
+      "fecha": "2026-06-24"
+    }
+  },
+  "ubicacion": {
+    "ciudad": {
+      "valor": "N3361 Oberá",
+      "clase": "VERIFICADO-OBLIG",
+      "source": "maps_scrape",
+      "confidence": 0.9,
+      "fecha": "2026-06-24"
+    },
+    "direccion": {
+      "valor": "Tinogasta 933, N3361 Oberá, Misiones",
+      "clase": "VERIFICADO-OPC",
+      "source": "maps_scrape",
+      "confidence": 0.98,
+      "fecha": "2026-06-24"
+    }
+  },
+  "contacto": {
+    "telefono": {
+      "valor": "03755 23-1650",
+      "clase": "VERIFICADO-OPC",
+      "source": "maps_scrape",
+      "confidence": 0.95,
+      "fecha": "2026-06-24"
+    }
+  },
+  "place_id": {
+    "valor": "9659205943439986436",
+    "clase": "VERIFICADO-OPC",
+    "source": "maps_scrape",
+    "confidence": 1,
+    "fecha": "2026-06-24"
+  },
+  "estado_web": "sin_web"
+}

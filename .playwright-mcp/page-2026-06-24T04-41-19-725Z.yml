@@ -1,0 +1,117 @@
+- generic "Google Maps" [ref=e2]:
+  - generic [ref=e3]:
+    - application "Mapa·Usa las teclas de flecha para desplazarte por el mapa.·Obtén información sobre un sitio pulsando la tecla numérica correspondiente." [ref=e8]
+    - search [ref=e14]:
+      - button "Menú" [ref=e16] [cursor=pointer]:
+        - generic [ref=e17]: 
+      - generic [ref=e18]:
+        - combobox [ref=e20]: Estudio Jurídico Dr. Dardo Koziarski
+        - button "Búsqueda" [ref=e22] [cursor=pointer]:
+          - generic [ref=e23]: 
+        - button "Cerrar" [ref=e25] [cursor=pointer]:
+          - generic [ref=e26]: 
+    - generic [ref=e27]:
+      - main "Estudio Jurídico Dr. Dardo Koziarski" [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e35]:
+            - button "Foto de Estudio Jurídico Dr. Dardo Koziarski" [active] [ref=e37] [cursor=pointer]:
+              - img [ref=e38]
+            - button "Ver fotos" [ref=e39] [cursor=pointer]:
+              - generic [ref=e40]: 
+              - generic [ref=e41]: Ver fotos
+          - generic [ref=e44]:
+            - heading "Estudio Jurídico Dr. Dardo Koziarski" [level=1] [ref=e46]: Estudio Jurídico Dr. Dardo Koziarski
+            - generic [ref=e48]:
+              - generic [ref=e51]:
+                - text: 4,8
+                - img "4,8 estrellas" [ref=e52]
+              - button "Abogado" [ref=e61]
+          - region "Acciones para Estudio Jurídico Dr. Dardo Koziarski" [ref=e64]:
+            - button "Cómo llegar" [ref=e66] [cursor=pointer]:
+              - generic [ref=e68]: 
+              - generic [ref=e69]: Cómo llegar
+            - button "Guardar" [ref=e71] [cursor=pointer]:
+              - generic [ref=e73]: 
+              - generic [ref=e74]: Guardar
+            - button "Cercano" [ref=e76] [cursor=pointer]:
+              - generic [ref=e78]: 
+              - generic [ref=e79]: Cercano
+            - button "Enviar al teléfono" [ref=e81] [cursor=pointer]:
+              - generic [ref=e83]: 
+              - generic [ref=e84]: Enviar al teléfono
+            - button "Compartir" [ref=e86] [cursor=pointer]:
+              - generic [ref=e88]: 
+              - generic [ref=e89]: Compartir
+          - region "Información de Estudio Jurídico Dr. Dardo Koziarski" [ref=e92]:
+            - generic [ref=e93]:
+              - 'button "Dirección: Tinogasta 933, N3361 Oberá, Misiones" [ref=e94] [cursor=pointer]':
+                - generic [ref=e95]:
+                  - generic [ref=e97]: 
+                  - generic [ref=e99]: Tinogasta 933, N3361 Oberá, Misiones
+              - button "Copiar la dirección" [ref=e102] [cursor=pointer]:
+                - generic [ref=e104]: 
+            - generic [ref=e105]:
+              - 'button "Teléfono: 03755 23-1650" [ref=e106] [cursor=pointer]':
+                - generic [ref=e107]:
+                  - generic [ref=e109]: 
+                  - generic [ref=e111]: 03755 23-1650
+              - generic [ref=e112]:
+                - button "Copiar el número de teléfono" [ref=e114] [cursor=pointer]:
+                  - generic [ref=e116]: 
+                - link "Llamar al número de teléfono" [ref=e118] [cursor=pointer]:
+                  - /url: tel:03755231650
+                  - generic [ref=e120]: 
+            - generic [ref=e121]:
+              - 'button "Plus Code: GV7R+8H Oberá, Misiones" [ref=e122] [cursor=pointer]':
+                - generic [ref=e123]:
+                  - generic [ref=e125]: 
+                  - generic [ref=e127]: GV7R+8H Oberá, Misiones
+              - generic [ref=e128]:
+                - button "Copiar Plus Code" [ref=e130] [cursor=pointer]:
+                  - generic [ref=e132]: 
+                - button "Más información sobre los códigos plus" [ref=e134] [cursor=pointer]:
+                  - generic [ref=e136]: 
+          - button "Sugerir un cambio" [ref=e140] [cursor=pointer]:
+            - generic [ref=e141]:
+              - generic [ref=e142]: 
+              - generic [ref=e143]: Sugerir un cambio
+          - generic [ref=e146]:
+            - heading "Añadir la información que falta" [level=2] [ref=e147]
+            - button "Más información" [ref=e148] [cursor=pointer]:
+              - generic [ref=e149]: 
+          - button "Añadir horario" [ref=e151]:
+            - generic [ref=e152]:
+              - generic [ref=e153]: 
+              - generic [ref=e154]: Añadir horario
+          - button "Añadir sitio web" [ref=e156]:
+            - generic [ref=e157]:
+              - generic [ref=e158]: 
+              - generic [ref=e159]: Añadir sitio web
+          - heading "Fotos" [level=2] [ref=e163]
+          - button "Street View" [ref=e166] [cursor=pointer]:
+            - img [ref=e168]
+            - generic [ref=e171]: 
+          - button "Añadir fotos y vídeos" [ref=e175] [cursor=pointer]:
+            - generic [ref=e176]:
+              - generic [ref=e177]: 
+              - generic [ref=e178]: Añadir fotos y vídeos
+          - button "Escribir una reseña" [ref=e184] [cursor=pointer]:
+            - generic [ref=e185]:
+              - generic [ref=e186]: 
+              - generic [ref=e187]: Escribir una reseña
+          - link "Acerca de estos datos" [ref=e192] [cursor=pointer]:
+            - /url: https://support.google.com/local-listings?p=how_google_sources&authuser=0&hl=es
+            - generic [ref=e194]: Acerca de estos datos
+          - generic [ref=e197]:
+            - generic [ref=e199]: 
+            - generic [ref=e200]:
+              - text: Estás en una vista limitada de Google Maps.
+              - button "Más información sobre la vista limitada" [ref=e201] [cursor=pointer]: Más información
+          - heading "Saca el máximo partido de Google Maps Iniciar sesión" [level=2] [ref=e205]:
+            - generic [ref=e206]: Saca el máximo partido de Google Maps
+            - button "Iniciar sesión" [ref=e209] [cursor=pointer]:
+              - generic [ref=e211]: Iniciar sesión
+      - generic [ref=e212]:
+        - button "Ocultar el panel lateral" [ref=e213] [cursor=pointer]:
+          - generic [ref=e214]: 
+        - generic [ref=e215]: Ocultar el panel lateral

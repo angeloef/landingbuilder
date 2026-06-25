@@ -1,0 +1,34 @@
+{
+  "mission_id": "flosi_obera",
+  "hero": {
+    "titulo": "Flosi & Asociados",
+    "subtitulo": "Estudio jurídico en Oberá con más de 40 años de trayectoria",
+    "cta_texto": "Consultar ahora"
+  },
+  "areas_practica": {
+    "titulo": "Áreas de Práctica",
+    "items": [
+      "Civil",
+      "Laboral",
+      "Familia"
+    ]
+  },
+  "prueba_social": {
+    "titulo": "Lo que dicen nuestros clientes",
+    "resenas": [
+      {
+        "autor": "Cliente verificado",
+        "texto": "+40 años de trayectoria, atención excelente.",
+        "rating": 5
+      }
+    ]
+  },
+  "contacto": {
+    "titulo": "Contactanos",
+    "whatsapp": "+5493755000000"
+  },
+  "meta": {
+    "title": "Flosi & Asociados | Estudio Jurídico en Oberá",
+    "description": "Estudio jurídico en Oberá con más de 40 años de trayectoria. Especialistas en Derecho Civil, Laboral y Familia."
+  }
+}

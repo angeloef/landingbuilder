@@ -1,0 +1,187 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation "Principal" [ref=e3]:
+      - link "Estudio Jurídico Santiago — inicio" [ref=e4] [cursor=pointer]:
+        - /url: "#inicio"
+        - generic [ref=e5]: S
+        - generic [ref=e6]:
+          - text: Santiago y Asoc.
+          - generic [ref=e7]: Estudio Jurídico · Posadas
+      - generic [ref=e8]:
+        - link "Áreas" [ref=e9] [cursor=pointer]:
+          - /url: "#areas"
+        - link "Enfoque" [ref=e10] [cursor=pointer]:
+          - /url: "#enfoque"
+        - link "Publicaciones" [ref=e11] [cursor=pointer]:
+          - /url: "#publicaciones"
+        - link "Contacto" [ref=e12] [cursor=pointer]:
+          - /url: "#contacto"
+        - link "Consultar" [ref=e13] [cursor=pointer]:
+          - /url: https://wa.me/5493764422998
+      - link "Solicitar consulta" [ref=e14] [cursor=pointer]:
+        - /url: "#contacto"
+      - button "Abrir menú" [ref=e15] [cursor=pointer]
+  - main [ref=e19]:
+    - generic [ref=e21]:
+      - paragraph [ref=e22]: Posadas · Misiones
+      - heading "Más de cuatro décadas al servicio del derecho." [level=1] [ref=e24]:
+        - text: Más de cuatro décadas
+        - emphasis [ref=e25]: al servicio del derecho
+        - text: .
+      - paragraph [ref=e26]: "Una propuesta integral: asesoramiento que abarca las distintas áreas y disciplinas jurídicas, con iniciativa, vocación y tradición. Para empresas, instituciones y familias de Misiones."
+      - generic [ref=e27]:
+        - link "Solicitar una consulta" [ref=e28] [cursor=pointer]:
+          - /url: "#contacto"
+        - link "Áreas de práctica" [ref=e29] [cursor=pointer]:
+          - /url: "#areas"
+      - generic [ref=e30]:
+        - generic [ref=e31]:
+          - generic [ref=e32]: "+40"
+          - text: años de trayectoria
+        - generic [ref=e33]:
+          - generic [ref=e34]: Integral
+          - text: visión interdisciplinaria
+        - generic [ref=e35]:
+          - generic [ref=e36]: Posadas
+          - text: Sarmiento 2318, 2º piso
+    - generic [ref=e38]:
+      - generic [ref=e39]: Iniciativa · vocación · tradición
+      - generic [ref=e40]: Trabajo en equipo interdisciplinario
+      - generic [ref=e41]: Marcas registradas y propiedad intelectual
+      - generic [ref=e42]: Capacitación permanente
+    - generic [ref=e44]:
+      - generic [ref=e45]:
+        - paragraph [ref=e46]: Áreas de práctica
+        - heading "Un asesoramiento que abarca cada disciplina." [level=2] [ref=e47]
+        - paragraph [ref=e48]: Acompañamos a personas, empresas e instituciones con una mirada integral del problema jurídico y de la operación de cada cliente.
+      - generic [ref=e49]:
+        - article [ref=e50]:
+          - img [ref=e52]
+          - heading "Civil y Comercial" [level=3] [ref=e54]
+          - paragraph [ref=e55]: Contratos, daños, propiedad y conflictos comerciales con seguimiento integral.
+        - article [ref=e56]:
+          - img [ref=e58]
+          - heading "Societario y Empresas" [level=3] [ref=e60]
+          - paragraph [ref=e61]: Constitución, gobierno societario y asesoramiento permanente a la operación.
+        - article [ref=e62]:
+          - img [ref=e64]
+          - heading "Laboral" [level=3] [ref=e67]
+          - paragraph [ref=e68]: Relaciones laborales y reclamos, asesorando a empleadores y trabajadores.
+        - article [ref=e69]:
+          - img [ref=e71]
+          - heading "Marcas Registradas" [level=3] [ref=e73]
+          - paragraph [ref=e74]: Registro y defensa de marcas y propiedad intelectual ante el INPI.
+        - article [ref=e75]:
+          - img [ref=e77]
+          - heading "Familia y Sucesiones" [level=3] [ref=e79]
+          - paragraph [ref=e80]: Sucesiones, divorcios y conflictos familiares con un trato humano y cercano.
+        - article [ref=e81]:
+          - img [ref=e83]
+          - heading "Tributario y Administrativo" [level=3] [ref=e86]
+          - paragraph [ref=e87]: Gestiones ante organismos públicos y planificación frente a la administración.
+      - paragraph [ref=e88]: Áreas de práctica representativas de un estudio de asesoramiento integral. Consultá por tu caso particular para confirmar el alcance.
+    - generic [ref=e90]:
+      - generic [ref=e91]:
+        - paragraph [ref=e92]: El enfoque
+        - paragraph [ref=e93]:
+          - text: «Una
+          - emphasis [ref=e94]: propuesta integral
+          - text: ": apertura, creatividad y análisis exhaustivo de cada caso.»"
+      - generic [ref=e95]:
+        - generic [ref=e96]:
+          - generic [ref=e97]: "01"
+          - generic [ref=e98]:
+            - heading "Iniciativa" [level=3] [ref=e99]
+            - paragraph [ref=e100]: Una mirada proactiva que anticipa los problemas en lugar de sólo reaccionar a ellos.
+        - generic [ref=e101]:
+          - generic [ref=e102]: "02"
+          - generic [ref=e103]:
+            - heading "Vocación" [level=3] [ref=e104]
+            - paragraph [ref=e105]: Compromiso con la excelencia y con la confianza que cada cliente deposita en el estudio.
+        - generic [ref=e106]:
+          - generic [ref=e107]: "03"
+          - generic [ref=e108]:
+            - heading "Tradición" [level=3] [ref=e109]
+            - paragraph [ref=e110]: Más de cuatro décadas de experiencia y capacitación permanente al servicio del derecho.
+    - generic [ref=e113]:
+      - generic [ref=e114]: SS
+      - generic [ref=e115]:
+        - paragraph [ref=e116]: El estudio
+        - heading "Dr. Sergio César Santiago" [level=3] [ref=e117]
+        - paragraph [ref=e118]: Fundador · Estudio Jurídico Santiago y Asoc.
+        - paragraph [ref=e119]: Fundado por el Dr. Sergio César Santiago, el estudio reúne más de 40 años de trayectoria en Posadas. Un equipo interdisciplinario que combina visión integral, trabajo en equipo y un conocimiento profundo de la operación de cada cliente para ofrecer soluciones jurídicas sólidas.
+    - generic [ref=e121]:
+      - generic [ref=e122]:
+        - paragraph [ref=e123]: Publicaciones
+        - heading "Conocimiento que compartimos." [level=2] [ref=e124]
+        - paragraph [ref=e125]: El estudio publica análisis y novedades jurídicas como parte de su capacitación permanente.
+      - generic [ref=e126]:
+        - article [ref=e127]:
+          - text: Civil y Comercial
+          - heading "Novedades del derecho contractual" [level=3] [ref=e128]
+          - paragraph [ref=e129]: Análisis de cambios normativos y su impacto práctico para empresas y particulares.
+        - article [ref=e130]:
+          - text: Propiedad Intelectual
+          - 'heading "Marcas: registro y defensa" [level=3] [ref=e131]'
+          - paragraph [ref=e132]: Guías sobre el registro de marcas y la protección de activos intangibles.
+        - article [ref=e133]:
+          - text: Empresas
+          - heading "Buenas prácticas societarias" [level=3] [ref=e134]
+          - paragraph [ref=e135]: Recomendaciones para el gobierno y el cumplimiento de las sociedades.
+      - paragraph [ref=e136]: Selección representativa de líneas de publicación del estudio.
+    - generic [ref=e138]:
+      - generic [ref=e139]:
+        - paragraph [ref=e140]: Contacto
+        - heading "Conversemos sobre tu caso." [level=2] [ref=e141]
+        - paragraph [ref=e142]: Solicitá una consulta con el estudio. Te respondemos a la brevedad para evaluar tu situación.
+        - generic [ref=e143]:
+          - link "Teléfono 0376 442-2998 · 442-9318" [ref=e144] [cursor=pointer]:
+            - /url: tel:+543764422998
+            - img [ref=e146]
+            - generic [ref=e148]:
+              - generic [ref=e149]: Teléfono
+              - text: 0376 442-2998 · 442-9318
+          - link "Email contacto@estudiosantiago.com.ar" [ref=e150] [cursor=pointer]:
+            - /url: mailto:contacto@estudiosantiago.com.ar
+            - img [ref=e152]
+            - generic [ref=e155]:
+              - generic [ref=e156]: Email
+              - text: contacto@estudiosantiago.com.ar
+          - generic [ref=e157]:
+            - img [ref=e159]
+            - generic [ref=e162]:
+              - generic [ref=e163]: Estudio
+              - text: Sarmiento 2318, 2º piso — Posadas, Misiones
+      - generic [ref=e164]:
+        - heading "Solicitar consulta" [level=3] [ref=e165]
+        - paragraph [ref=e166]: Escribinos por WhatsApp o seguinos en nuestras redes para conocer las últimas novedades del estudio.
+        - link "Escribir por WhatsApp" [ref=e167] [cursor=pointer]:
+          - /url: https://wa.me/5493764422998
+        - generic [ref=e168]:
+          - link "Instagram" [ref=e169] [cursor=pointer]:
+            - /url: https://instagram.com/estudiojuridico_santiago
+            - img [ref=e170]
+          - link "Facebook" [ref=e174] [cursor=pointer]:
+            - /url: https://www.facebook.com/
+            - img [ref=e175]
+          - link "LinkedIn" [ref=e177] [cursor=pointer]:
+            - /url: https://www.linkedin.com/
+            - img [ref=e178]
+  - contentinfo [ref=e181]:
+    - generic [ref=e182]:
+      - generic [ref=e183]:
+        - generic [ref=e184]:
+          - generic [ref=e185]: S
+          - generic [ref=e186]:
+            - text: Santiago y Asoc.
+            - generic [ref=e187]: Estudio Jurídico · Posadas
+        - generic [ref=e188]:
+          - link "Áreas" [ref=e189] [cursor=pointer]:
+            - /url: "#areas"
+          - link "Enfoque" [ref=e190] [cursor=pointer]:
+            - /url: "#enfoque"
+          - link "Publicaciones" [ref=e191] [cursor=pointer]:
+            - /url: "#publicaciones"
+          - link "Contacto" [ref=e192] [cursor=pointer]:
+            - /url: "#contacto"
+      - paragraph [ref=e193]: © 2026 Estudio Jurídico Santiago y Asoc. — Sarmiento 2318, 2º piso, Posadas, Misiones. Tel. 0376 442-2998. Este sitio tiene fines informativos y no constituye asesoramiento legal ni genera relación profesional; cada caso requiere una consulta particular.

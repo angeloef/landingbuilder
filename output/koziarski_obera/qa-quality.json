@@ -1,0 +1,15 @@
+{
+  "mission_id": "koziarski_obera",
+  "validator": "scrutiny",
+  "status": "pass",
+  "modelo": "quality-gate",
+  "assertions_falladas": [],
+  "issues": [],
+  "comandos": [
+    {
+      "cmd": "quality:gate koziarski_obera",
+      "exit": 0
+    }
+  ],
+  "respeto_procedimientos": true
+}

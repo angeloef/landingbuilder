@@ -1,0 +1,20 @@
+{
+  "mission_id": "m2-ejecutando",
+  "estado": "ejecutando",
+  "milestone_actual": 1,
+  "presupuesto": {
+    "tokens_max": 300000,
+    "tokens_usados": 145000,
+    "usd_max": 6.0
+  },
+  "features": [
+    { "id": "F-003", "estado": "ok", "assertions": ["AC-01"] },
+    { "id": "F-004", "estado": "en_progreso", "assertions": ["CP-03"] },
+    { "id": "F-005", "estado": "pendiente", "assertions": ["UX-01"] }
+  ],
+  "validaciones": [],
+  "follow_up_features": ["UX-01 (contraste de color)"],
+  "handoffs": [
+    { "de": "worker-brand", "para": "worker-copy", "estado": "ok", "timestamp": "2025-06-02T08:00:00Z" }
+  ]
+}

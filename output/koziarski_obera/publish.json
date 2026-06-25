@@ -1,0 +1,11 @@
+{
+  "mission_id": "koziarski_obera",
+  "published": true,
+  "url": "https://landing.example.com/koziarski_obera",
+  "screenshotPath": "/tmp/koziarski_obera_screenshot.png",
+  "pdfPath": "/tmp/koziarski_obera_landing.pdf",
+  "smokeTest": {
+    "page_loads": true,
+    "cta_valid": true
+  }
+}

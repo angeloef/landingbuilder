@@ -1,0 +1,26 @@
+{
+  "mission_id": "koziarski_obera",
+  "hero": {
+    "titulo": "Estudio Jurídico Dr. Dardo Koziarski",
+    "subtitulo": "Asesoramiento legal en Oberá, Misiones",
+    "cta_texto": "Consultas al 03755 23-1650"
+  },
+  "areas_practica": {
+    "titulo": "Áreas de Práctica",
+    "items": [
+      "Derecho Civil",
+      "Derecho Comercial",
+      "Derecho de Familia",
+      "Derecho Laboral"
+    ]
+  },
+  "contacto": {
+    "titulo": "Contactanos",
+    "telefono": "03755 23-1650",
+    "whatsapp": "03755 23-1650"
+  },
+  "meta": {
+    "title": "Estudio Jurídico Dr. Dardo Koziarski | Abogados en Oberá",
+    "description": "Estudio jurídico en Oberá, Misiones. Especialistas en Derecho Civil, Comercial, de Familia y Laboral. Consultas al 03755 23-1650."
+  }
+}

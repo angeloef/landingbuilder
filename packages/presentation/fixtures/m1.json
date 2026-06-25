@@ -1,0 +1,24 @@
+{
+  "mission_id": "m1-aprobada",
+  "estado": "aprobado",
+  "milestone_actual": 3,
+  "presupuesto": {
+    "tokens_max": 500000,
+    "tokens_usados": 320000,
+    "usd_max": 10.0
+  },
+  "features": [
+    { "id": "F-001", "estado": "ok", "assertions": ["AC-01", "AC-02"] },
+    { "id": "F-002", "estado": "ok", "assertions": ["CP-01", "CP-02"] }
+  ],
+  "validaciones": [
+    { "tipo": "scrutiny", "resultado": "pass" },
+    { "tipo": "user_testing", "resultado": "pass" }
+  ],
+  "follow_up_features": [],
+  "handoffs": [
+    { "de": "worker-brand", "para": "worker-copy", "estado": "ok", "timestamp": "2025-06-01T10:00:00Z" },
+    { "de": "worker-copy", "para": "worker-assembly", "estado": "ok", "timestamp": "2025-06-01T12:00:00Z" },
+    { "de": "worker-assembly", "para": "validation", "estado": "ok", "timestamp": "2025-06-01T14:00:00Z" }
+  ]
+}

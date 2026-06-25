@@ -1,0 +1,30 @@
+{
+  "resumen": {
+    "total": 1,
+    "aprobados": 1,
+    "presentados": 0,
+    "en_cola": 0,
+    "ejecutando": 0,
+    "validando": 0,
+    "tasa_completitud": 100,
+    "presupuesto_total_usado": 2500
+  },
+  "misiones": [
+    {
+      "mission_id": "koziarski_obera",
+      "estado": "aprobado",
+      "completitud": 100,
+      "assertions_pendientes": [],
+      "presupuesto_usado": 2500
+    }
+  ],
+  "cola_revision": [
+    {
+      "mission_id": "koziarski_obera",
+      "estado": "aprobado",
+      "completitud": 100,
+      "assertions_pendientes": [],
+      "presupuesto_usado": 2500
+    }
+  ]
+}

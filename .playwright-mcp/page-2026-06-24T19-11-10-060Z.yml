@@ -1,0 +1,57 @@
+- generic [active] [ref=e1]:
+  - heading "Galería de imágenes — estudios jurídicos" [level=1] [ref=e2]
+  - paragraph [ref=e3]:
+    - text: "Licencia Unsplash (uso comercial libre, sin atribución). 10 imágenes verificadas. Manifest:"
+    - code [ref=e4]: manifest.json
+    - text: .
+  - generic [ref=e5]:
+    - figure "courthouse Columnas neoclásicas de un tribunal" [ref=e6]:
+      - img "Columnas neoclásicas de un tribunal" [ref=e7]
+      - generic [ref=e8]:
+        - text: courthouse
+        - text: Columnas neoclásicas de un tribunal
+    - figure "justice Estatua de la justicia con balanza" [ref=e9]:
+      - img "Estatua de la justicia con balanza" [ref=e10]
+      - generic [ref=e11]:
+        - text: justice
+        - text: Estatua de la justicia con balanza
+    - figure "library Biblioteca jurídica con tomos de leyes" [ref=e12]:
+      - img "Biblioteca jurídica con tomos de leyes" [ref=e13]
+      - generic [ref=e14]:
+        - text: library
+        - text: Biblioteca jurídica con tomos de leyes
+    - figure "library Estantería con libros de derecho" [ref=e15]:
+      - img "Estantería con libros de derecho" [ref=e16]
+      - generic [ref=e17]:
+        - text: library
+        - text: Estantería con libros de derecho
+    - figure "handshake Apretón de manos profesional tras un acuerdo" [ref=e18]:
+      - img "Apretón de manos profesional tras un acuerdo" [ref=e19]
+      - generic [ref=e20]:
+        - text: handshake
+        - text: Apretón de manos profesional tras un acuerdo
+    - figure "office_interior Interior de oficina profesional" [ref=e21]:
+      - img "Interior de oficina profesional" [ref=e22]
+      - generic [ref=e23]:
+        - text: office_interior
+        - text: Interior de oficina profesional
+    - figure "office_desk Escritorio de estudio jurídico con documentos" [ref=e24]:
+      - img "Escritorio de estudio jurídico con documentos" [ref=e25]
+      - generic [ref=e26]:
+        - text: office_desk
+        - text: Escritorio de estudio jurídico con documentos
+    - figure "desk_detail Firma de documentos legales con lapicera" [ref=e27]:
+      - img "Firma de documentos legales con lapicera" [ref=e28]
+      - generic [ref=e29]:
+        - text: desk_detail
+        - text: Firma de documentos legales con lapicera
+    - figure "meeting Reunión de asesoramiento profesional" [ref=e30]:
+      - img "Reunión de asesoramiento profesional" [ref=e31]
+      - generic [ref=e32]:
+        - text: meeting
+        - text: Reunión de asesoramiento profesional
+    - figure "building Edificio corporativo moderno" [ref=e33]:
+      - img "Edificio corporativo moderno" [ref=e34]
+      - generic [ref=e35]:
+        - text: building
+        - text: Edificio corporativo moderno

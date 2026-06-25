@@ -1,0 +1,23 @@
+═══════════════════════════════════════════
+ MISSION CONTROL — Landing Page Builder
+═══════════════════════════════════════════
+
+Resumen
+  Total misiones:    1
+  Aprobados:         1  ██████████ 100%
+  En cola:           0  ░░░░░░░░░░ 0%
+  Ejecutando:        0  ░░░░░░░░░░ 0%
+  Validando:         0  ░░░░░░░░░░ 0%
+  Presentados:       0  ░░░░░░░░░░ 0%
+  Completitud global: 100%
+  Presupuesto usado:  2.5K tokens | $0.01 USD | $0.0094 USD
+
+Misiones
+  ID                      Estado        Compl.  Tokens   Handoff
+  ─────────────────────────────────────────────────────────────────
+  mendez_obera             aprobado       100%     2.5K —       
+
+Cola de revisión (1)
+  mendez_obera  → requiere atención
+
+═══════════════════════════════════════════

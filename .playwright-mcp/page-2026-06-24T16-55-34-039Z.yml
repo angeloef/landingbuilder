@@ -1,0 +1,102 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - img "Fachada de un palacio de justicia clásico" [ref=e4]
+    - generic [ref=e6]:
+      - heading "Estudio Jurídico Dr. Dardo Koziarski" [level=1] [ref=e7]
+      - paragraph [ref=e8]: Asesoramiento jurídico integral en Oberá, Misiones.
+      - link "Solicitar una consulta" [ref=e9] [cursor=pointer]:
+        - /url: "#contact"
+  - list [ref=e11]:
+    - listitem [ref=e12]:
+      - generic [ref=e13]:
+        - text: Derecho Civil
+        - superscript [ref=e14]: ejemplo
+    - listitem [ref=e15]:
+      - generic [ref=e16]:
+        - text: Derecho Laboral
+        - superscript [ref=e17]: ejemplo
+    - listitem [ref=e18]:
+      - generic [ref=e19]:
+        - text: Derecho de Familia
+        - superscript [ref=e20]: ejemplo
+    - listitem [ref=e21]: Atención en Oberá
+  - generic [ref=e23]:
+    - heading "Áreas de Práctica" [level=2] [ref=e24]
+    - list [ref=e25]:
+      - listitem [ref=e26]:
+        - generic [ref=e27]:
+          - text: Derecho Civil
+          - superscript [ref=e28]: ejemplo
+      - listitem [ref=e29]:
+        - generic [ref=e30]:
+          - text: Derecho Laboral
+          - superscript [ref=e31]: ejemplo
+      - listitem [ref=e32]:
+        - generic [ref=e33]:
+          - text: Derecho de Familia
+          - superscript [ref=e34]: ejemplo
+      - listitem [ref=e35]:
+        - generic [ref=e36]:
+          - text: Sucesiones
+          - superscript [ref=e37]: ejemplo
+  - generic [ref=e38]:
+    - img "Biblioteca jurídica con estanterías de libros" [ref=e39]
+    - generic [ref=e41]:
+      - heading "Sobre el Estudio" [level=2] [ref=e42]
+      - paragraph [ref=e43]:
+        - generic [ref=e44]:
+          - text: Un estudio jurídico comprometido con la defensa de los derechos de sus clientes, con atención cercana y personalizada en Oberá.
+          - superscript [ref=e45]: ejemplo
+  - generic [ref=e47]:
+    - heading "Cómo trabajamos" [level=2] [ref=e48]
+    - list [ref=e49]:
+      - listitem [ref=e50]:
+        - generic [ref=e51]: "1"
+        - heading "Consulta inicial" [level=3] [ref=e52]
+        - paragraph [ref=e53]: Escuchamos su caso y evaluamos las opciones disponibles.
+      - listitem [ref=e54]:
+        - generic [ref=e55]: "2"
+        - heading "Estrategia" [level=3] [ref=e56]
+        - paragraph [ref=e57]: Definimos un plan de acción claro y a su medida.
+      - listitem [ref=e58]:
+        - generic [ref=e59]: "3"
+        - heading "Seguimiento" [level=3] [ref=e60]
+        - paragraph [ref=e61]: Acompañamos cada etapa del proceso con comunicación constante.
+  - generic [ref=e63]:
+    - heading "Nuestro enfoque" [level=2] [ref=e64]
+    - list [ref=e65]:
+      - listitem [ref=e66]:
+        - generic [ref=e67]:
+          - text: Atención personalizada
+          - superscript [ref=e68]: ejemplo
+      - listitem [ref=e69]:
+        - generic [ref=e70]:
+          - text: Comunicación clara
+          - superscript [ref=e71]: ejemplo
+      - listitem [ref=e72]:
+        - generic [ref=e73]:
+          - text: Compromiso con cada caso
+          - superscript [ref=e74]: ejemplo
+    - paragraph [ref=e75]: Contenido ilustrativo de muestra, no representa resultados reales.
+  - generic [ref=e77]:
+    - heading "Preguntas Frecuentes" [level=2] [ref=e78]
+    - generic [ref=e79]:
+      - group [ref=e80]:
+        - generic "¿Cómo solicito una consulta?" [ref=e81] [cursor=pointer]
+      - group [ref=e82]:
+        - generic "¿Qué áreas atienden?" [ref=e83] [cursor=pointer]
+  - generic [ref=e84]:
+    - img "Vista urbana de la ciudad" [ref=e85]
+    - generic [ref=e87]:
+      - heading "¿Necesita asesoramiento legal?" [level=2] [ref=e88]
+      - link "Contáctenos hoy" [ref=e89] [cursor=pointer]:
+        - /url: "#contact"
+  - generic [ref=e91]:
+    - heading "Contacto" [level=2] [ref=e92]
+    - list
+  - contentinfo [ref=e93]:
+    - generic [ref=e94]:
+      - paragraph [ref=e95]: Estudio Jurídico Dr. Dardo Koziarski
+      - paragraph [ref=e96]: Oberá, Misiones
+      - paragraph [ref=e97]: La información de este sitio tiene carácter general y no constituye asesoramiento legal específico.
+      - paragraph [ref=e98]: © 2026 Estudio Jurídico Dr. Dardo Koziarski

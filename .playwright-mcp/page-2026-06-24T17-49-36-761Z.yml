@@ -1,0 +1,167 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - navigation "Principal" [ref=e3]:
+      - link "Rivero Dubil, Abogado Penalista — inicio" [ref=e4] [cursor=pointer]:
+        - /url: "#inicio"
+        - generic [ref=e5]: Rivero Dubil
+        - generic [ref=e6]: Abogado Penalista
+      - generic [ref=e7]:
+        - link "Áreas" [ref=e8] [cursor=pointer]:
+          - /url: "#areas"
+        - link "Enfoque" [ref=e9] [cursor=pointer]:
+          - /url: "#enfoque"
+        - link "Proceso" [ref=e10] [cursor=pointer]:
+          - /url: "#proceso"
+        - link "Contacto" [ref=e11] [cursor=pointer]:
+          - /url: "#contacto"
+        - link "Consulta 24 hs" [ref=e12] [cursor=pointer]:
+          - /url: https://wa.me/5493755554992
+      - link "Consulta 24 hs" [ref=e13] [cursor=pointer]:
+        - /url: https://wa.me/5493755554992
+  - main [ref=e14]:
+    - generic [ref=e16]:
+      - paragraph [ref=e17]: Oberá · Misiones
+      - heading "Defensa penal con criterio humano." [level=1] [ref=e18]:
+        - text: Defensa penal con
+        - emphasis [ref=e19]: criterio humano
+        - text: .
+      - paragraph [ref=e20]: «Si la vida te da problemas jurídicos, te ofrezco soluciones. Para mí, vos no sos un expediente.» Atención inmediata ante denuncias, detenciones y allanamientos.
+      - generic [ref=e21]:
+        - link "Hablar por WhatsApp" [ref=e22] [cursor=pointer]:
+          - /url: https://wa.me/5493755554992
+        - link "Ver áreas de práctica" [ref=e23] [cursor=pointer]:
+          - /url: "#areas"
+      - generic [ref=e24]:
+        - generic [ref=e25]: Dr. Gabriel A. Rivero Dubil · M.P. N°5669
+        - generic [ref=e26]: Urgencias 24 hs · denuncias y detenciones
+        - generic [ref=e27]: Río Negro 52, 1º piso · Oberá
+    - generic [ref=e29]:
+      - paragraph [ref=e30]:
+        - strong [ref=e31]: ¿Detención, denuncia o allanamiento?
+        - text: Intervención estratégica desde el primer momento, cualquier día y horario.
+      - link "Llamar ahora" [ref=e32] [cursor=pointer]:
+        - /url: tel:+5493755554992
+    - generic [ref=e34]:
+      - generic [ref=e35]:
+        - paragraph [ref=e36]: Áreas de práctica
+        - heading "Un mismo estudio para los problemas que la vida no avisa." [level=2] [ref=e37]
+        - paragraph [ref=e38]: Patrocinio y asesoramiento en las materias que más afectan a las personas y familias de Oberá y la zona.
+      - generic [ref=e39]:
+        - article [ref=e40]:
+          - img [ref=e42]
+          - heading "Derecho Penal" [level=3] [ref=e44]
+          - paragraph [ref=e45]: Defensa en denuncias, detenciones y allanamientos. Intervención urgente y estrategia desde el inicio.
+        - article [ref=e46]:
+          - img [ref=e48]
+          - heading "Civil y Comercial" [level=3] [ref=e50]
+          - paragraph [ref=e51]: Conflictos de propiedad, contratos, daños y cobro de deudas. Acompañamiento en cada instancia.
+        - article [ref=e52]:
+          - img [ref=e54]
+          - heading "Derecho Laboral" [level=3] [ref=e56]
+          - paragraph [ref=e57]: Despidos, reclamos y accidentes de trabajo. Defensa de los derechos de trabajadores.
+        - article [ref=e58]:
+          - img [ref=e60]
+          - heading "Familia" [level=3] [ref=e62]
+          - paragraph [ref=e63]: Divorcios, cuotas alimentarias, régimen de comunicación y conflictos familiares.
+        - article [ref=e64]:
+          - img [ref=e66]
+          - heading "Tránsito y Accidentes" [level=3] [ref=e68]
+          - paragraph [ref=e69]: Reclamos por accidentes de tránsito, infracciones y gestión integral del siniestro.
+        - article [ref=e70]:
+          - img [ref=e72]
+          - heading "Previsional y Ciudadanía" [level=3] [ref=e75]
+          - paragraph [ref=e76]: Jubilaciones, pensiones y trámites de ciudadanía con seguimiento personalizado.
+    - generic [ref=e78]:
+      - generic [ref=e79]:
+        - paragraph [ref=e80]: El enfoque
+        - paragraph [ref=e81]:
+          - text: «Para mí,
+          - emphasis [ref=e82]: vos no sos un expediente
+          - text: ": sos una persona con un problema que tiene solución.»"
+      - generic [ref=e83]:
+        - generic [ref=e84]:
+          - generic [ref=e85]: "01"
+          - generic [ref=e86]:
+            - heading "Atención inmediata" [level=3] [ref=e87]
+            - paragraph [ref=e88]: Respuesta ante denuncias, detenciones y allanamientos en el momento crítico, las 24 horas.
+        - generic [ref=e89]:
+          - generic [ref=e90]: "02"
+          - generic [ref=e91]:
+            - heading "Intervención estratégica" [level=3] [ref=e92]
+            - paragraph [ref=e93]: Una estrategia definida desde el primer contacto, no una reacción improvisada.
+        - generic [ref=e94]:
+          - generic [ref=e95]: "03"
+          - generic [ref=e96]:
+            - heading "Trato cercano y claro" [level=3] [ref=e97]
+            - paragraph [ref=e98]: Explicaciones sin tecnicismos y acompañamiento humano durante todo el proceso.
+    - generic [ref=e100]:
+      - generic [ref=e101]:
+        - paragraph [ref=e102]: Cómo trabajamos
+        - heading "Del primer mensaje a una estrategia clara." [level=2] [ref=e103]
+      - generic [ref=e104]:
+        - generic [ref=e105]:
+          - heading "Contacto" [level=3] [ref=e106]
+          - paragraph [ref=e107]: Escribís o llamás y describimos juntos tu situación, sin compromiso inicial.
+        - generic [ref=e108]:
+          - heading "Análisis" [level=3] [ref=e109]
+          - paragraph [ref=e110]: Evaluamos el caso y definimos los pasos y la estrategia más conveniente para vos.
+        - generic [ref=e111]:
+          - heading "Acompañamiento" [level=3] [ref=e112]
+          - paragraph [ref=e113]: Te representamos y te mantenemos informado en cada instancia del proceso.
+    - generic [ref=e116]:
+      - generic [ref=e117]: RD
+      - generic [ref=e118]:
+        - paragraph [ref=e119]: El profesional
+        - heading "Dr. Gabriel Alejandro Rivero Dubil" [level=3] [ref=e120]
+        - paragraph [ref=e121]: Abogado · M.P. N°5669 — T°XIX F°69 · M.F. T°509 F°598
+        - paragraph [ref=e122]: Abogado penalista con estudio en Oberá, Misiones. Brinda defensa penal y asesoramiento en derecho civil, laboral, de familia, tránsito y previsional, con un trato directo y humano para cada persona que acompaña.
+    - generic [ref=e124]:
+      - generic [ref=e125]:
+        - paragraph [ref=e126]: Contacto
+        - heading "Hablemos de tu caso hoy." [level=2] [ref=e127]
+        - paragraph [ref=e128]: Atención de urgencias las 24 horas. Respondé este primer paso y empezamos a resolver.
+        - generic [ref=e129]:
+          - link "Teléfono / WhatsApp 03755-15554992" [ref=e130] [cursor=pointer]:
+            - /url: https://wa.me/5493755554992
+            - img [ref=e132]
+            - generic [ref=e134]:
+              - generic [ref=e135]: Teléfono / WhatsApp
+              - text: 03755-15554992
+          - link "Email gariverodubil@gmail.com" [ref=e136] [cursor=pointer]:
+            - /url: mailto:gariverodubil@gmail.com
+            - img [ref=e138]
+            - generic [ref=e141]:
+              - generic [ref=e142]: Email
+              - text: gariverodubil@gmail.com
+          - link "Instagram @riverodubilabg" [ref=e143] [cursor=pointer]:
+            - /url: https://instagram.com/riverodubilabg
+            - img [ref=e145]
+            - generic [ref=e149]:
+              - generic [ref=e150]: Instagram
+              - text: "@riverodubilabg"
+          - generic [ref=e151]:
+            - img [ref=e153]
+            - generic [ref=e156]:
+              - generic [ref=e157]: Estudio
+              - text: Río Negro N° 52, 1º piso — Oberá, Misiones
+      - generic [ref=e158]:
+        - heading "Urgencias 24 horas" [level=3] [ref=e159]
+        - paragraph [ref=e160]: Ante una detención, denuncia o allanamiento, cada minuto cuenta. Escribí ahora y recibí respuesta inmediata.
+        - link "Escribir por WhatsApp" [ref=e161] [cursor=pointer]:
+          - /url: https://wa.me/5493755554992
+  - contentinfo [ref=e162]:
+    - generic [ref=e163]:
+      - generic [ref=e164]:
+        - generic [ref=e165]:
+          - generic [ref=e166]: Rivero Dubil
+          - generic [ref=e167]: Abogado Penalista · Oberá
+        - generic [ref=e168]:
+          - link "Áreas" [ref=e169] [cursor=pointer]:
+            - /url: "#areas"
+          - link "Enfoque" [ref=e170] [cursor=pointer]:
+            - /url: "#enfoque"
+          - link "Proceso" [ref=e171] [cursor=pointer]:
+            - /url: "#proceso"
+          - link "Contacto" [ref=e172] [cursor=pointer]:
+            - /url: "#contacto"
+      - paragraph [ref=e173]: © 2026 Dr. Gabriel A. Rivero Dubil — M.P. N°5669. Río Negro N° 52, 1º piso, Oberá, Misiones. Este sitio tiene fines informativos y no constituye asesoramiento legal ni genera relación profesional; cada caso requiere una consulta particular.
